@@ -28,11 +28,26 @@ class ChatModeWeb:
     All of the web logic for chat mode
     """
 
+    # The only body a chat client legitimately POSTs is a small JSON object
+    # holding a username (validated to < 128 characters). Cap the request body
+    # well above that but far below anything that could exhaust memory. A body
+    # whose Content-Length is over the cap is rejected with 413 without being
+    # read, and a chunked body is only read up to the cap. Without this,
+    # request.get_json() buffers and parses the whole body into memory first,
+    # which a remote participant could abuse to stall or OOM the service.
+    MAX_BODY_SIZE = 64 * 1024
+
     def __init__(self, common, web):
         self.common = common
         self.common.log("ChatModeWeb", "__init__")
 
         self.web = web
+
+        # Reject an oversized request body before it is read into memory. This
+        # Web object only ever serves chat mode, so the limit applies to the
+        # chat routes alone; the Socket.IO transport reads its own frames and
+        # is unaffected.
+        self.web.app.config["MAX_CONTENT_LENGTH"] = self.MAX_BODY_SIZE
 
         # This tracks users in the server
         self.connected_users = []
@@ -85,6 +100,11 @@ class ChatModeWeb:
         shown to everyone, so no other form of it needs checking.
         """
         try:
+            # Check the length first: a valid name is unchanged by sanitizing, so
+            # a name that's too long can never be valid, and sanitizing costs time
+            # in proportion to its length (Socket.IO messages can be up to 1 MB)
+            if len(username) >= 128:
+                return False
             sanitized = " ".join(self.remove_unallowed_characters(username).split())
             return (
                 sanitized != ""
@@ -130,8 +150,15 @@ class ChatModeWeb:
         )
         def update_session_username():
             history_id = self.cur_history_id
-            data = request.get_json()
-            username = data.get("username", session.get("name")).strip()
+            # A body that isn't a JSON object is treated as giving no username,
+            # and a username that isn't a string as an invalid (empty) one
+            data = request.get_json(silent=True)
+            if not isinstance(data, dict):
+                data = {}
+            username = data.get("username", session.get("name"))
+            if not isinstance(username, str):
+                username = ""
+            username = username.strip()
             if self.validate_username(username):
                 session["name"] = username
                 self.web.add_request(
@@ -185,6 +212,10 @@ class ChatModeWeb:
         def text(message):
             """Sent by a client when the user entered a new message.
             The message is sent to all people in the server."""
+            if not isinstance(message, dict) or not isinstance(
+                message.get("msg"), str
+            ):
+                return
             emit(
                 "chat_message",
                 {"username": session.get("name"), "msg": message["msg"]},
@@ -196,7 +227,8 @@ class ChatModeWeb:
             """Sent by a client when the user updates their username.
             The message is sent to all people in the server."""
             current_name = session.get("name")
-            new_name = message.get("username", "").strip()
+            new_name = message.get("username") if isinstance(message, dict) else None
+            new_name = new_name.strip() if isinstance(new_name, str) else ""
             if self.validate_username(new_name):
                 session["name"] = new_name
                 self.connected_users[self.connected_users.index(current_name)] = (
