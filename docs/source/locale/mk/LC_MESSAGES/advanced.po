@@ -6,23 +6,25 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: OnionShare 2.5\n"
-"Report-Msgid-Bugs-To: \n"
+"Report-Msgid-Bugs-To: onionshare-dev@lists.riseup.net\n"
 "POT-Creation-Date: 2026-11-07 11:53+1100\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
+"PO-Revision-Date: 2026-11-30 00:51+0000\n"
+"Last-Translator: stojkovskistefan <stefanstojkovski@gmail.com>\n"
 "Language-Team: none\n"
 "Language: mk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n==1 || n%10==1 ? 0 : 1;\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #: ../../source/advanced.rst:2
 msgid "Advanced Usage"
-msgstr ""
+msgstr "Напредно користење"
 
 #: ../../source/advanced.rst:7
 msgid "Save Tabs"
-msgstr ""
+msgstr "Зачувување јазичиња"
 
 #: ../../source/advanced.rst:9
 msgid ""
@@ -30,12 +32,19 @@ msgid ""
 "Persistently hosted websites are available on the same address even if the "
 "computer they are shared from is rebooted."
 msgstr ""
+"Кога ќе ги затворите јазичињата на OnionShare што ги хостирате, тие се "
+"уништуваат и не може повторно да се користат. Трајно хостираните веб-"
+"страници се достапни на истата адреса дури и ако компјутерот од кој се "
+"споделуваат се рестартира."
 
 #: ../../source/advanced.rst:12
 msgid ""
 "Make any tab persistent by checking the \"Always open this tab when "
 "OnionShare is started\" box before starting your server."
 msgstr ""
+"Секое јазиче може да го направите трајно ако го штиклирате полето „Секогаш "
+"отворај го ова јазиче кога ќе се стартува OnionShare“ пред да го стартувате "
+"серверот."
 
 #: ../../source/advanced.rst:16
 msgid ""
@@ -43,22 +52,29 @@ msgid ""
 "opened. Each service then can be started manually, and will be available on "
 "the same OnionShare address and be protected by the same private key."
 msgstr ""
+"Кога ќе го отворите OnionShare, зачуваните јазичиња од претходната сесија ќе "
+"бидат отворени. Секоја услуга потоа може рачно да се стартува и ќе биде "
+"достапна на истата адреса на OnionShare и заштитена со истиот приватен клуч."
 
 #: ../../source/advanced.rst:19
 msgid ""
 "If you save a tab, a copy of its onion service secret key is stored on your "
 "computer."
 msgstr ""
+"Ако зачувате јазиче, на вашиот компјутер се чува копија од тајниот клуч на "
+"неговата onion услуга."
 
 #: ../../source/advanced.rst:24
 msgid "Turn Off Private Key"
-msgstr ""
+msgstr "Исклучување на приватниот клуч"
 
 #: ../../source/advanced.rst:26
 msgid ""
 "By default, all OnionShare services are protected with a private key, which "
 "Tor calls \"client authentication\"."
 msgstr ""
+"Стандардно, сите услуги на OnionShare се заштитени со приватен клуч, што Tor "
+"го нарекува „автентикација на клиентот“."
 
 #: ../../source/advanced.rst:28
 msgid ""
@@ -66,6 +82,9 @@ msgid ""
 "OnionShare service. If you want to allow the public to use your service, "
 "it's better to disable the private key altogether."
 msgstr ""
+"Tor Browser ќе побара да го внесете приватниот клуч кога ќе вчитате услуга "
+"на OnionShare. Ако сакате јавноста да ја користи вашата услуга, подобро е "
+"целосно да го исклучите приватниот клуч."
 
 #: ../../source/advanced.rst:31
 msgid ""
@@ -74,10 +93,14 @@ msgid ""
 "Then the server will be public and a private key is not needed to load it in "
 "the Tor Browser."
 msgstr ""
+"За да го исклучите приватниот клуч за кое било јазиче, штиклирајте го полето "
+"„Ова е јавна услуга на OnionShare (го исклучува приватниот клуч)“ пред да го "
+"стартувате серверот. Тогаш серверот ќе биде јавен и нема да треба приватен "
+"клуч за да се вчита во Tor Browser."
 
 #: ../../source/advanced.rst:37
 msgid "Custom Titles"
-msgstr ""
+msgstr "Сопствени наслови"
 
 #: ../../source/advanced.rst:39
 msgid ""
@@ -85,16 +108,21 @@ msgid ""
 "title for each type of service. For example, the default title for chat "
 "services is \"OnionShare Chat\"."
 msgstr ""
+"Кога луѓето вчитуваат услуги на OnionShare во Tor Browser, го гледаат "
+"стандардниот наслов за секој тип услуга. На пример, стандардниот наслов за "
+"услугите за разговор е „OnionShare Chat“."
 
 #: ../../source/advanced.rst:42
 msgid ""
 "If you edit the \"Custom title\" setting before starting a server you can "
 "change it."
 msgstr ""
+"Можете да го промените ако ја уредите поставката „Сопствен наслов“ пред да "
+"го стартувате серверот."
 
 #: ../../source/advanced.rst:45
 msgid "Scheduled Times"
-msgstr ""
+msgstr "Закажани времиња"
 
 #: ../../source/advanced.rst:47
 msgid ""
@@ -104,6 +132,11 @@ msgid ""
 "time\", \"Stop onion service at scheduled time\", or both, and set the "
 "respective desired dates and times."
 msgstr ""
+"OnionShare овозможува точно да закажете кога услугата да започне и кога да "
+"запре. Пред да стартувате сервер, кликнете „Прикажи напредни поставки“ во "
+"неговото јазиче, па штиклирајте ги полињата до „Стартувај ја onion услугата "
+"во закажано време“, „Запри ја onion услугата во закажано време“ или двете, и "
+"поставете ги посакуваните датуми и времиња."
 
 #: ../../source/advanced.rst:51
 msgid ""
@@ -111,6 +144,9 @@ msgid ""
 "\"Start sharing\" button is clicked. Services scheduled to stop in the "
 "future display a countdown timer when started."
 msgstr ""
+"Услугите закажани да започнат во иднина прикажуваат тајмер за одбројување "
+"кога ќе се кликне копчето „Започни споделување“. Услугите закажани да запрат "
+"во иднина прикажуваат тајмер за одбројување кога ќе се стартуваат."
 
 #: ../../source/advanced.rst:54
 msgid ""
@@ -119,6 +155,11 @@ msgid ""
 "in the future if you are not there to prevent it. If nothing happens to you, "
 "you can cancel the service before it's scheduled to start."
 msgstr ""
+"**Закажувањето автоматско стартување на услуга на OnionShare може да се "
+"користи како т.н. „dead man's switch“**. Тоа значи дека вашата услуга "
+"станува јавна во одредено време во иднина ако не сте тука да го спречите "
+"тоа. Ако не ви се случи ништо, можете да ја откажете услугата пред "
+"закажаното стартување."
 
 #: ../../source/advanced.rst:60
 msgid ""
@@ -126,42 +167,52 @@ msgid ""
 "exposure**. If you want to share secret info or something that will be "
 "outdated, you can do so for selected limited time."
 msgstr ""
+"**Закажувањето автоматско запирање на услуга на OnionShare ја ограничува "
+"нејзината изложеност**. Ако сакате да споделите тајни информации или нешто "
+"што ќе застари, можете да го направите тоа за избрано ограничено време."
 
 #: ../../source/advanced.rst:68
 msgid "Command-line Interface"
-msgstr ""
+msgstr "Интерфејс од командна линија"
 
 #: ../../source/advanced.rst:70
 msgid ""
 "In addition to its graphical interface, OnionShare has a command-line "
 "interface."
 msgstr ""
+"Покрај графичкиот интерфејс, OnionShare има и интерфејс од командна линија."
 
 #: ../../source/advanced.rst:73
 msgid "Installing the CLI version"
-msgstr ""
+msgstr "Инсталирање на CLI-верзијата"
 
 #: ../../source/advanced.rst:75
 msgid ""
 "If you have installed the Snap, macOS or Windows package, you already have "
 "the CLI version installed."
 msgstr ""
+"Ако сте го инсталирале пакетот за Snap, macOS или Windows, CLI-верзијата "
+"веќе ви е инсталирана."
 
 #: ../../source/advanced.rst:77
 msgid ""
 "Alternatively, you can install just the command-line version of OnionShare "
 "using ``pip3``::"
 msgstr ""
+"Друга можност е да ја инсталирате само верзијата на OnionShare за командна "
+"линија со ``pip3``::"
 
 #: ../../source/advanced.rst:81
 msgid ""
 "Note that you will also need the ``tor`` package installed. In macOS, "
 "install it with: ``brew install tor``"
 msgstr ""
+"Ќе ви треба и инсталиран пакетот ``tor``. На macOS инсталирајте го со: "
+"``brew install tor``"
 
 #: ../../source/advanced.rst:83
 msgid "Then run it like this::"
-msgstr ""
+msgstr "Потоа стартувајте го вака::"
 
 #: ../../source/advanced.rst:87
 msgid ""
@@ -169,55 +220,68 @@ msgid ""
 "`CLI README file <https://github.com/onionshare/onionshare/blob/develop/cli/"
 "README.md>`_ in the Git repository."
 msgstr ""
+"Информации за инсталирање на различни оперативни системи има во `датотеката "
+"CLI README <https://github.com/onionshare/onionshare/blob/develop/cli/"
+"README.md>`_ во Git-репозиториумот."
 
 #: ../../source/advanced.rst:90
 msgid "Running the CLI from Snap"
-msgstr ""
+msgstr "Стартување на CLI од Snap"
 
 #: ../../source/advanced.rst:92
 msgid ""
 "If you installed OnionShare using the Snap package, you can run "
 "``onionshare.cli`` to access the command-line interface version."
 msgstr ""
+"Ако OnionShare сте го инсталирале со пакетот Snap, можете да стартувате "
+"``onionshare.cli`` за да пристапите до верзијата со интерфејс од командна "
+"линија."
 
 #: ../../source/advanced.rst:95
 msgid "Running the CLI from macOS"
-msgstr ""
+msgstr "Стартување на CLI на macOS"
 
 #: ../../source/advanced.rst:97
 msgid ""
 "From Terminal, you can run ``/Applications/OnionShare.app/Contents/MacOS/"
 "onionshare-cli --help``"
 msgstr ""
+"Од Terminal можете да стартувате ``/Applications/OnionShare.app/Contents/"
+"MacOS/onionshare-cli --help``"
 
 #: ../../source/advanced.rst:100
 msgid "Running the CLI from Windows"
-msgstr ""
+msgstr "Стартување на CLI на Windows"
 
 #: ../../source/advanced.rst:102
 msgid ""
 "In the Windows installation, the executable ``onionshare-cli.exe`` is "
 "available."
 msgstr ""
+"Во инсталацијата за Windows е достапна извршната датотека ``onionshare-"
+"cli.exe``."
 
 #: ../../source/advanced.rst:105
 msgid "Usage"
-msgstr ""
+msgstr "Користење"
 
 #: ../../source/advanced.rst:107
 msgid ""
 "Browse the command-line documentation by running ``onionshare --help``::"
 msgstr ""
+"Прегледајте ја документацијата за командната линија со ``onionshare --"
+"help``::"
 
 #: ../../source/advanced.rst:172
 msgid "Running the CLI as a systemd unit file"
-msgstr ""
+msgstr "Стартување на CLI како systemd unit-датотека"
 
 #: ../../source/advanced.rst:174
 msgid ""
 "It is possible to automatically start OnionShare from the CLI using a "
 "systemd unit file."
 msgstr ""
+"OnionShare може автоматски да се стартува од CLI со systemd unit-датотека."
 
 #: ../../source/advanced.rst:176
 msgid ""
@@ -225,10 +289,13 @@ msgid ""
 "mode, and want to start the same onion service every time your machine "
 "starts."
 msgstr ""
+"Ова може да ви биде особено корисно ако работите во „трајен“ режим и сакате "
+"истата onion услуга да се стартува секогаш кога ќе се вклучи вашиот "
+"компјутер."
 
 #: ../../source/advanced.rst:178
 msgid "To do this, you need to prepare some OnionShare json config first."
-msgstr ""
+msgstr "За тоа, прво треба да подготвите JSON-конфигурација за OnionShare."
 
 #: ../../source/advanced.rst:180
 msgid ""
@@ -237,6 +304,10 @@ msgid ""
 "the settings, but if you already have OnionShare installed, it probably "
 "looks much like this already::"
 msgstr ""
+"Ова е главната конфигурација на OnionShare. Во овој пример, таа е зачувана "
+"во ``/home/user/.config/onionshare/onionshare.json``. Можеби ќе треба да "
+"наместите некои поставки, но ако OnionShare веќе ви е инсталиран, веројатно "
+"таа веќе изгледа речиси вака::"
 
 #: ../../source/advanced.rst:209
 msgid ""
@@ -244,12 +315,18 @@ msgid ""
 "user/.config/onionshare/persistent/my-persistent-onion.json``, that looks "
 "like this::"
 msgstr ""
+"Обрнете внимание на делот 'persistent_tabs'. Сега ќе создадеме датотека ``/"
+"home/user/.config/onionshare/persistent/my-persistent-onion.json`` што "
+"изгледа вака::"
 
 #: ../../source/advanced.rst:249
 msgid ""
 "**Don't actually use this private key, service_id or client_auth keys! They "
 "are shown only as an example. Never share the private_key with anyone.**"
 msgstr ""
+"**Во никој случај не ги користете овој приватен клуч, service_id или "
+"клучевите client_auth! Тие се прикажани само како пример. Никогаш не го "
+"споделувајте private_key со никого.**"
 
 #: ../../source/advanced.rst:251
 msgid ""
@@ -260,6 +337,13 @@ msgid ""
 "unpin that tab once you've generated it the first time. Or, you can leave it "
 "where it is, and use that persistent file in your systemd unit file below."
 msgstr ""
+"Најлесниот начин да ги генерирате onion адресата и приватниот клуч е прво да "
+"создадете „закачено“ јазиче на OnionShare во десктоп-апликацијата и да го "
+"стартувате споделувањето за прв пат. Со тоа трајните поставки ќе се зачуваат "
+"во папката ``.config/onionshare/persistent/`` под случајно име. Откако ќе го "
+"генерирате првиот пат, можете да го откачите тоа јазиче. Или, можете да го "
+"оставите каде што е и да ја користите таа трајна датотека во systemd unit-"
+"датотеката подолу."
 
 #: ../../source/advanced.rst:253
 msgid ""
@@ -268,10 +352,14 @@ msgid ""
 "as well as changes to any paths to the onionshare-cli binary or the paths to "
 "your JSON configs and shares."
 msgstr ""
+"Сега можете да создадете systemd unit-датотека во ``/etc/systemd/system/"
+"onionshare-cli.service``. Наместете ги User и Group на вашиот корисник и "
+"група, како и патеките до извршната датотека onionshare-cli и до вашите JSON-"
+"конфигурации и споделувања."
 
 #: ../../source/advanced.rst:255
 msgid "The systemd unit file should look like this::"
-msgstr ""
+msgstr "systemd unit-датотеката треба да изгледа вака::"
 
 #: ../../source/advanced.rst:270
 msgid ""
@@ -279,11 +367,16 @@ msgid ""
 "``filenames`` section of the ``my-persistent-onion.json`` file, it's still "
 "necessary to specify it as the argument to the onionshare-cli command."
 msgstr ""
+"Иако ``/home/user/my-shared-file.txt`` е дефинирана во делот ``filenames`` "
+"од датотеката ``my-persistent-onion.json``, сепак треба да се наведе како "
+"аргумент на командата onionshare-cli."
 
 #: ../../source/advanced.rst:272
 msgid ""
 "Be sure to run ``sudo systemctl daemon-reload`` after creating the unit file."
 msgstr ""
+"Откако ќе ја создадете unit-датотеката, задолжително стартувајте ``sudo "
+"systemctl daemon-reload``."
 
 #: ../../source/advanced.rst:274
 msgid ""
@@ -291,30 +384,39 @@ msgid ""
 "``journalctl`` installed, you can run ``sudo journalctl -f -t onionshare-"
 "cli``, and you should see some output of your service starting::"
 msgstr ""
+"Сега можете да стартувате ``sudo systemctl start onionshare-cli.service``. "
+"Ако имате инсталирано ``journalctl``, можете да стартувате ``sudo "
+"journalctl -f -t onionshare-cli`` и треба да видите излез од стартувањето на "
+"вашата услуга::"
 
 #: ../../source/advanced.rst:284
 msgid ""
 "If you don't want your users to use a Private Key, set ``public`` to be "
 "``true`` in the ``general`` settings of the my-persistent-onion.json file."
 msgstr ""
+"Ако не сакате вашите корисници да користат приватен клуч, поставете "
+"``public`` на ``true`` во поставките ``general`` на датотеката my-persistent-"
+"onion.json."
 
 #: ../../source/advanced.rst:288
 msgid "Keyboard Shortcuts"
-msgstr ""
+msgstr "Кратенки на тастатурата"
 
 #: ../../source/advanced.rst:290
 msgid ""
 "The OnionShare desktop application contains some keyboard shortcuts, for "
 "convenience and accessibility::"
 msgstr ""
+"Десктоп-апликацијата OnionShare има неколку кратенки на тастатурата, за "
+"полесно и попристапно користење::"
 
 #: ../../source/advanced.rst:295
 msgid "And from the main mode chooser screen::"
-msgstr ""
+msgstr "А од главниот екран за избор на режим::"
 
 #: ../../source/advanced.rst:305
 msgid "Migrating your OnionShare data to another computer"
-msgstr ""
+msgstr "Пренесување на податоците на OnionShare на друг компјутер"
 
 #: ../../source/advanced.rst:307
 msgid ""
@@ -322,28 +424,33 @@ msgid ""
 "computer. This is especially true if you had a 'persistent' onion address "
 "and you want to preserve it."
 msgstr ""
+"Можеби ќе сакате да ги пренесете податоците на OnionShare кога ќе преминете "
+"на друг компјутер. Ова особено важи ако сте имале „трајна“ onion адреса и "
+"сакате да ја зачувате."
 
 #: ../../source/advanced.rst:309
 msgid ""
 "OnionShare stores all such data in a specific folder. Copy the relevant "
 "folder for your operating system below, to your new computer:"
 msgstr ""
+"OnionShare ги чува сите такви податоци во одредена папка. Копирајте ја "
+"соодветната папка за вашиот оперативен систем подолу на новиот компјутер:"
 
 #: ../../source/advanced.rst:311
 msgid "Linux: ``~/.config/onionshare``"
-msgstr ""
+msgstr "Linux: ``~/.config/onionshare``"
 
 #: ../../source/advanced.rst:312
 msgid "macOS: ``~/Library/Application Support/OnionShare``"
-msgstr ""
+msgstr "macOS: ``~/Library/Application Support/OnionShare``"
 
 #: ../../source/advanced.rst:313
 msgid "Windows: ``%APPDATA%\\OnionShare``"
-msgstr ""
+msgstr "Windows: ``%APPDATA%\\OnionShare``"
 
 #: ../../source/advanced.rst:317
 msgid "Configuration file parameters"
-msgstr ""
+msgstr "Параметри на конфигурациската датотека"
 
 #: ../../source/advanced.rst:319
 msgid ""
@@ -351,6 +458,10 @@ msgid ""
 "versions use this configuration file. The CLI also lets you specify a path "
 "to a custom configuration file with ``--config``."
 msgstr ""
+"OnionShare ги чува своите поставки во JSON-датотека. И CLI-верзијата и "
+"десктоп-верзијата ја користат оваа конфигурациска датотека. CLI ви "
+"овозможува и да наведете патека до сопствена конфигурациска датотека со ``--"
+"config``."
 
 #: ../../source/advanced.rst:321
 msgid ""
@@ -358,31 +469,34 @@ msgid ""
 "configuration file has other parameters not listed here, they may be "
 "obsolete from older OnionShare versions."
 msgstr ""
+"Подолу се параметрите на конфигурациската датотека и што значат. Ако вашата "
+"конфигурациска датотека има други параметри што не се наведени тука, можеби "
+"се застарени од постари верзии на OnionShare."
 
 #: ../../source/advanced.rst:324 ../../source/advanced.rst:404
 #: ../../source/advanced.rst:415 ../../source/advanced.rst:426
 #: ../../source/advanced.rst:441 ../../source/advanced.rst:452
 #: ../../source/advanced.rst:467
 msgid "Parameter"
-msgstr ""
+msgstr "Параметар"
 
 #: ../../source/advanced.rst:324 ../../source/advanced.rst:404
 #: ../../source/advanced.rst:415 ../../source/advanced.rst:426
 #: ../../source/advanced.rst:441 ../../source/advanced.rst:452
 #: ../../source/advanced.rst:467
 msgid "Type"
-msgstr ""
+msgstr "Тип"
 
 #: ../../source/advanced.rst:324 ../../source/advanced.rst:404
 #: ../../source/advanced.rst:415 ../../source/advanced.rst:426
 #: ../../source/advanced.rst:441 ../../source/advanced.rst:452
 #: ../../source/advanced.rst:467
 msgid "Explanation"
-msgstr ""
+msgstr "Објаснување"
 
 #: ../../source/advanced.rst:326
 msgid "version"
-msgstr ""
+msgstr "version"
 
 #: ../../source/advanced.rst:326 ../../source/advanced.rst:327
 #: ../../source/advanced.rst:328 ../../source/advanced.rst:330
@@ -396,16 +510,17 @@ msgstr ""
 #: ../../source/advanced.rst:454 ../../source/advanced.rst:455
 #: ../../source/advanced.rst:470
 msgid "``string``"
-msgstr ""
+msgstr "``string``"
 
 #: ../../source/advanced.rst:326
 msgid ""
 "The version of OnionShare. You should not ever need to change this value."
 msgstr ""
+"Верзијата на OnionShare. Никогаш не би требало да ја менувате оваа вредност."
 
 #: ../../source/advanced.rst:327
 msgid "connection_type"
-msgstr ""
+msgstr "connection_type"
 
 #: ../../source/advanced.rst:327
 msgid ""
@@ -413,86 +528,103 @@ msgid ""
 "'automatic' (use Tor Browser's Tor connection), 'control_port' or "
 "'socket_file'. Default: 'bundled'"
 msgstr ""
+"Начинот на кој OnionShare се поврзува со Tor. Важечки опции се 'bundled', "
+"'automatic' (ја користи врската со Tor на Tor Browser), 'control_port' или "
+"'socket_file'. Стандардно: 'bundled'"
 
 #: ../../source/advanced.rst:328
 msgid "control_port_address"
-msgstr ""
+msgstr "control_port_address"
 
 #: ../../source/advanced.rst:328
 msgid ""
 "The IP address of Tor's Control port, if ``connection_type`` is set to "
 "'control_port'. Default: '127.0.0.1'"
 msgstr ""
+"IP-адресата на контролната порта на Tor, ако ``connection_type`` е поставено "
+"на 'control_port'. Стандардно: '127.0.0.1'"
 
 #: ../../source/advanced.rst:329
 msgid "control_port_port"
-msgstr ""
+msgstr "control_port_port"
 
 #: ../../source/advanced.rst:329 ../../source/advanced.rst:331
 #: ../../source/advanced.rst:337 ../../source/advanced.rst:458
 #: ../../source/advanced.rst:460
 msgid "``integer``"
-msgstr ""
+msgstr "``integer``"
 
 #: ../../source/advanced.rst:329
 msgid ""
 "The port number of Tor's Control port, if ``connection_type`` is set to "
 "'control_port'. Default: '9051'"
 msgstr ""
+"Бројот на контролната порта на Tor, ако ``connection_type`` е поставено на "
+"'control_port'. Стандардно: '9051'"
 
 #: ../../source/advanced.rst:330
 msgid "socks_address"
-msgstr ""
+msgstr "socks_address"
 
 #: ../../source/advanced.rst:330
 msgid ""
 "The IP address of Tor's SOCKS proxy, if ``connection_type`` is set to "
 "'control_port' or 'socket_file'. Default: '127.0.0.1'"
 msgstr ""
+"IP-адресата на SOCKS-проксито на Tor, ако ``connection_type`` е поставено на "
+"'control_port' или 'socket_file'. Стандардно: '127.0.0.1'"
 
 #: ../../source/advanced.rst:331
 msgid "socks_port"
-msgstr ""
+msgstr "socks_port"
 
 #: ../../source/advanced.rst:331
 msgid ""
 "The port number of Tor's SOCKS proxy, if ``connection_type`` is set to "
 "'control_port' or 'socket_file'. Default: ''9050'"
 msgstr ""
+"Бројот на портата на SOCKS-проксито на Tor, ако ``connection_type`` е "
+"поставено на 'control_port' или 'socket_file'. Стандардно: ''9050'"
 
 #: ../../source/advanced.rst:332
 msgid "socket_file_path"
-msgstr ""
+msgstr "socket_file_path"
 
 #: ../../source/advanced.rst:332
 msgid ""
 "The path to Tor's socket file, if ``connection_type`` is set to "
 "'socket_file'. Default: '/var/run/tor/control'"
 msgstr ""
+"Патеката до сокет-датотеката на Tor, ако ``connection_type`` е поставено на "
+"'socket_file'. Стандардно: '/var/run/tor/control'"
 
 #: ../../source/advanced.rst:333
 msgid "auth_type"
-msgstr ""
+msgstr "auth_type"
 
 #: ../../source/advanced.rst:333
 msgid ""
 "If access to Tor's control port requires a password, this can be set to "
 "'password', otherwise 'no_auth'. Default: 'no_auth'"
 msgstr ""
+"Ако пристапот до контролната порта на Tor бара лозинка, ова може да се "
+"постави на 'password', инаку на 'no_auth'. Стандардно: 'no_auth'"
 
 #: ../../source/advanced.rst:334
 msgid "auth_password"
-msgstr ""
+msgstr "auth_password"
 
 #: ../../source/advanced.rst:334
 msgid ""
 "If access to Tor's control port requires a password, and ``auth_type`` is "
 "set to 'password', specify the password here. Default: ''"
 msgstr ""
+"Ако пристапот до контролната порта на Tor бара лозинка и ``auth_type`` е "
+"поставено на 'password', тука наведете ја лозинката. Стандардно: ''"
 
 #: ../../source/advanced.rst:335
 msgid "auto_connect"
-msgstr ""
+msgstr "auto_connect"
 
 #: ../../source/advanced.rst:335 ../../source/advanced.rst:336
 #: ../../source/advanced.rst:338 ../../source/advanced.rst:346
@@ -503,43 +635,47 @@ msgstr ""
 #: ../../source/advanced.rst:457 ../../source/advanced.rst:459
 #: ../../source/advanced.rst:469 ../../source/advanced.rst:471
 msgid "``boolean``"
-msgstr ""
+msgstr "``boolean``"
 
 #: ../../source/advanced.rst:335
 msgid ""
 "Whether OnionShare should automatically connect to Tor when it starts. "
 "Default: False"
 msgstr ""
+"Дали OnionShare автоматски да се поврзува со Tor кога ќе се стартува. "
+"Стандардно: False"
 
 #: ../../source/advanced.rst:336
 msgid "use_autoupdate"
-msgstr ""
+msgstr "use_autoupdate"
 
 #: ../../source/advanced.rst:336
 msgid ""
 "Whether OnionShare should automatically check for updates (over Tor). This "
 "setting is only valid for MacOS or Windows installations. Default: True."
 msgstr ""
+"Дали OnionShare автоматски да проверува за ажурирања (преку Tor). Оваа "
+"поставка важи само за инсталации на MacOS или Windows. Стандардно: True."
 
 #: ../../source/advanced.rst:337
 msgid "autoupdate_timestamp"
-msgstr ""
+msgstr "autoupdate_timestamp"
 
 #: ../../source/advanced.rst:337
 msgid "The last time OnionShare checked for updates. Default: None"
-msgstr ""
+msgstr "Последниот пат кога OnionShare проверил за ажурирања. Стандардно: None"
 
 #: ../../source/advanced.rst:338
 msgid "bridges_enabled"
-msgstr ""
+msgstr "bridges_enabled"
 
 #: ../../source/advanced.rst:338
 msgid "Whether to connect to Tor using bridges. Default: False"
-msgstr ""
+msgstr "Дали да се поврзува со Tor преку мостови. Стандардно: False"
 
 #: ../../source/advanced.rst:339
 msgid "bridges_type"
-msgstr ""
+msgstr "bridges_type"
 
 #: ../../source/advanced.rst:339
 msgid ""
@@ -548,10 +684,14 @@ msgid ""
 "Tor), \"moat\" (request bridges from Tor's Moat API), or \"custom\" (user-"
 "supplied bridges). Default: \"built-in\""
 msgstr ""
+"Кога ``bridges_enabled`` е True, од каде да се вчитуваат мостовите. Опциите "
+"се \"built-in\" (мостови што доаѓаат со OnionShare и што може да се "
+"ажурираат од Tor), \"moat\" (барање мостови од Moat API на Tor) или "
+"\"custom\" (мостови што ги внесува корисникот). Стандардно: \"built-in\""
 
 #: ../../source/advanced.rst:340
 msgid "bridges_builtin_pt"
-msgstr ""
+msgstr "bridges_builtin_pt"
 
 #: ../../source/advanced.rst:340
 msgid ""
@@ -559,20 +699,25 @@ msgid ""
 "bridge protocol to use. Options are \"obfs4\", \"meek\" or \"snowflake\". "
 "Default: \"obfs4\""
 msgstr ""
+"Кога ``bridges_type`` е поставено на \"built-in\", ова одредува кој тип "
+"протокол за мост да се користи. Опциите се \"obfs4\", \"meek\" или "
+"\"snowflake\". Стандардно: \"obfs4\""
 
 #: ../../source/advanced.rst:341
 msgid "bridges_moat"
-msgstr ""
+msgstr "bridges_moat"
 
 #: ../../source/advanced.rst:341
 msgid ""
 "When ``bridges_type`` is set to \"moat\", the bridges returned from Tor's "
 "Moat API are stored here. Default: \"\""
 msgstr ""
+"Кога ``bridges_type`` е поставено на \"moat\", тука се чуваат мостовите "
+"добиени од Moat API на Tor. Стандардно: \"\""
 
 #: ../../source/advanced.rst:342
 msgid "bridges_custom"
-msgstr ""
+msgstr "bridges_custom"
 
 #: ../../source/advanced.rst:342
 msgid ""
@@ -580,29 +725,35 @@ msgid ""
 "user are stored here. Separate each bridge line in the string with '\\n'. "
 "Default: \"\""
 msgstr ""
+"Кога ``bridges_type`` е поставено на \"custom\", тука се чуваат мостовите "
+"што ги навел корисникот. Секоја линија за мост во низата одделете ја со '\\"
+"n'. Стандардно: \"\""
 
 #: ../../source/advanced.rst:343
 msgid "bridges_builtin"
-msgstr ""
+msgstr "bridges_builtin"
 
 #: ../../source/advanced.rst:343
 msgid "``dict``"
-msgstr ""
+msgstr "``dict``"
 
 #: ../../source/advanced.rst:343
 msgid ""
 "When ``bridges_type`` is set to \"built-in\", OnionShare obtains the latest "
 "built-in bridges recommended by Tor and stores them here. Default: {}"
 msgstr ""
+"Кога ``bridges_type`` е поставено на \"built-in\", OnionShare ги добива "
+"најновите вградени мостови што ги препорачува Tor и ги чува тука. "
+"Стандардно: {}"
 
 #: ../../source/advanced.rst:344
 msgid "persistent_tabs"
-msgstr ""
+msgstr "persistent_tabs"
 
 #: ../../source/advanced.rst:344 ../../source/advanced.rst:444
 #: ../../source/advanced.rst:472
 msgid "``list``"
-msgstr ""
+msgstr "``list``"
 
 #: ../../source/advanced.rst:344
 msgid ""
@@ -613,10 +764,16 @@ msgid ""
 "identifier, in a subfolder of the OnionShare configuration folder called "
 "'persistent'. Default: []"
 msgstr ""
+"Ако корисникот определил некои јазичиња како „зачувани“ (што значи дека се "
+"отвораат секогаш кога ќе се стартува OnionShare и нивната onion адреса не се "
+"менува), тие добиваат случаен идентификатор што се наведува тука. Трајниот "
+"onion се чува како JSON-датотека со исто име како овој идентификатор, во "
+"подпапка на конфигурациската папка на OnionShare наречена 'persistent'. "
+"Стандардно: []"
 
 #: ../../source/advanced.rst:345
 msgid "locale"
-msgstr ""
+msgstr "locale"
 
 #: ../../source/advanced.rst:345
 msgid ""
@@ -624,20 +781,26 @@ msgid ""
 "For valid locale codes, see 'available_locales' in https://github.com/"
 "onionshare/onionshare/blob/main/cli/onionshare_cli/settings.py"
 msgstr ""
+"Локалитетот што се користи во OnionShare. Стандардно: None (исто како 'en'). "
+"За важечките кодови на локалитети, видете 'available_locales' во https://"
+"github.com/onionshare/onionshare/blob/main/cli/onionshare_cli/settings.py"
 
 #: ../../source/advanced.rst:346
 msgid "theme"
-msgstr ""
+msgstr "theme"
 
 #: ../../source/advanced.rst:346
 msgid ""
 "The theme for the OnionShare desktop app. Valid options are 0 (automatically "
 "detect the user's computer's light or dark theme), 1 (light) or 2 (dark)."
 msgstr ""
+"Темата на десктоп-апликацијата OnionShare. Важечки опции се 0 (автоматски ја "
+"открива светлата или темната тема на компјутерот на корисникот), 1 (светла) "
+"или 2 (темна)."
 
 #: ../../source/advanced.rst:351
 msgid "Configuration file parameters for persistent onions"
-msgstr ""
+msgstr "Параметри на конфигурациската датотека за трајни onion услуги"
 
 #: ../../source/advanced.rst:353
 msgid ""
@@ -645,108 +808,128 @@ msgid ""
 "are stored in its own JSON file. The path to this file can be specified for "
 "the CLI tool with ``--persistent``."
 msgstr ""
+"Како што е опишано погоре, секој „траен“ onion има свои параметри што се "
+"чуваат во посебна JSON-датотека. Патеката до оваа датотека може да се наведе "
+"за CLI-алатката со ``--persistent``."
 
 #: ../../source/advanced.rst:355
 msgid "Here is an example persistent JSON configuration::"
-msgstr ""
+msgstr "Еве пример за трајна JSON-конфигурација::"
 
 #: ../../source/advanced.rst:398
 msgid ""
 "Below are the configuration file parameters for a persistent onion and what "
 "they mean, for each section in the JSON"
 msgstr ""
+"Подолу се параметрите на конфигурациската датотека за траен onion и што "
+"значат, за секој дел во JSON"
 
 #: ../../source/advanced.rst:401
 msgid "onion"
-msgstr ""
+msgstr "onion"
 
 #: ../../source/advanced.rst:406
 msgid "private_key"
-msgstr ""
+msgstr "private_key"
 
 #: ../../source/advanced.rst:406
 msgid "Base64-encoded private key of the onion service"
-msgstr ""
+msgstr "Приватниот клуч на onion услугата, кодиран во Base64"
 
 #: ../../source/advanced.rst:407
 msgid "client_auth_priv_key"
-msgstr ""
+msgstr "client_auth_priv_key"
 
 #: ../../source/advanced.rst:407
 msgid ""
 "The private key when using Client Authentication. Send this to the user."
 msgstr ""
+"Приватниот клуч при користење автентикација на клиентот. Испратете го на "
+"корисникот."
 
 #: ../../source/advanced.rst:408
 msgid "client_auth_pub_key"
-msgstr ""
+msgstr "client_auth_pub_key"
 
 #: ../../source/advanced.rst:408
 msgid ""
 "The public key when using Client Authentication. Used on OnionShare's side."
 msgstr ""
+"Јавниот клуч при користење автентикација на клиентот. Се користи на страната "
+"на OnionShare."
 
 #: ../../source/advanced.rst:412
 msgid "persistent"
-msgstr ""
+msgstr "persistent"
 
 #: ../../source/advanced.rst:417
 msgid "mode"
-msgstr ""
+msgstr "mode"
 
 #: ../../source/advanced.rst:417
 msgid ""
 "The mode used by this persistent onion. Options are \"share\", \"receive\", "
 "\"website\" or \"chat\"."
 msgstr ""
+"Режимот што го користи овој траен onion. Опциите се \"share\", \"receive\", "
+"\"website\" или \"chat\"."
 
 #: ../../source/advanced.rst:418
 msgid "enabled"
-msgstr ""
+msgstr "enabled"
 
 #: ../../source/advanced.rst:418
 msgid ""
 "Whether persistence is enabled for this onion. When the persistent option is "
 "unchecked in the desktop, this entire JSON file is deleted. Default: true"
 msgstr ""
+"Дали трајноста е овозможена за овој onion. Кога трајната опција ќе се "
+"отштиклира во десктоп-апликацијата, целата оваа JSON-датотека се брише. "
+"Стандардно: true"
 
 #: ../../source/advanced.rst:419
 msgid "autostart_on_launch"
-msgstr ""
+msgstr "autostart_on_launch"
 
 #: ../../source/advanced.rst:419
 msgid ""
 "Whether to automatically start this persistent onion when OnionShare starts "
 "and once Tor is connected. Default: false"
 msgstr ""
+"Дали овој траен onion автоматски да се стартува кога ќе се стартува "
+"OnionShare и штом ќе се поврзе Tor. Стандардно: false"
 
 #: ../../source/advanced.rst:423
 msgid "general"
-msgstr ""
+msgstr "general"
 
 #: ../../source/advanced.rst:428
 msgid "title"
-msgstr ""
+msgstr "title"
 
 #: ../../source/advanced.rst:428
 msgid ""
 "An optional custom title for displaying on the onion service. Default: null "
 "(\"OnionShare\" will be shown instead)"
 msgstr ""
+"Изборен сопствен наслов што се прикажува на onion услугата. Стандардно: null "
+"(наместо тоа ќе се прикаже „OnionShare“)"
 
 #: ../../source/advanced.rst:429
 msgid "public"
-msgstr ""
+msgstr "public"
 
 #: ../../source/advanced.rst:429
 msgid ""
 "Whether the onion service can be accessed with or without a Private Key "
 "(Client Authentication). If true, no Private Key is required."
 msgstr ""
+"Дали до onion услугата може да се пристапи со или без приватен клуч "
+"(автентикација на клиентот). Ако е true, не е потребен приватен клуч."
 
 #: ../../source/advanced.rst:430
 msgid "autostart_timer"
-msgstr ""
+msgstr "autostart_timer"
 
 #: ../../source/advanced.rst:430
 msgid ""
@@ -754,10 +937,13 @@ msgid ""
 "time can be set in the desktop app or specified in seconds with ``--auto-"
 "start-timer`` with the CLI tool. Default: false"
 msgstr ""
+"Дали onion услугата е поставена да започне во одредено време. Времето може "
+"да се постави во десктоп-апликацијата или да се наведе во секунди со ``--"
+"auto-start-timer`` во CLI-алатката. Стандардно: false"
 
 #: ../../source/advanced.rst:431
 msgid "autostop_timer"
-msgstr ""
+msgstr "autostop_timer"
 
 #: ../../source/advanced.rst:431
 msgid ""
@@ -765,117 +951,136 @@ msgid ""
 "can be set in the desktop app or specified in seconds with ``--auto-stop-"
 "timer`` with the CLI tool. Default: false"
 msgstr ""
+"Дали onion услугата е поставена да запре во одредено време. Времето може да "
+"се постави во десктоп-апликацијата или да се наведе во секунди со ``--auto-"
+"stop-timer`` во CLI-алатката. Стандардно: false"
 
 #: ../../source/advanced.rst:432
 msgid "service_id"
-msgstr ""
+msgstr "service_id"
 
 #: ../../source/advanced.rst:432
 msgid ""
 "The 32-character onion service URL, without the scheme and without the "
 "'.onion' suffix."
 msgstr ""
+"URL-адресата на onion услугата од 32 знаци, без шемата и без наставката "
+"'.onion'."
 
 #: ../../source/advanced.rst:435
 msgid ""
 "The below are settings specific to the 'mode' specified in the "
 "``persistent`` section above."
 msgstr ""
+"Подолу се поставките специфични за режимот ('mode') наведен во делот "
+"``persistent`` погоре."
 
 #: ../../source/advanced.rst:438
 msgid "share"
-msgstr ""
+msgstr "share"
 
 #: ../../source/advanced.rst:443
 msgid "autostop_sharing"
-msgstr ""
+msgstr "autostop_sharing"
 
 #: ../../source/advanced.rst:443
 msgid ""
 "Whether to automatically stop the share once files are downloaded the first "
 "time. Default: true"
 msgstr ""
+"Дали автоматски да се запре споделувањето откако датотеките ќе се преземат "
+"првиот пат. Стандардно: true"
 
 #: ../../source/advanced.rst:444 ../../source/advanced.rst:472
 msgid "filenames"
-msgstr ""
+msgstr "filenames"
 
 #: ../../source/advanced.rst:444 ../../source/advanced.rst:472
 msgid "A list of files to share. Default: []"
-msgstr ""
+msgstr "Список датотеки за споделување. Стандардно: []"
 
 #: ../../source/advanced.rst:445 ../../source/advanced.rst:471
 msgid "log_filenames"
-msgstr ""
+msgstr "log_filenames"
 
 #: ../../source/advanced.rst:445 ../../source/advanced.rst:471
 msgid ""
 "Whether to log URL requests to stdout when using the CLI tool. Default: false"
 msgstr ""
+"Дали барањата за URL-адреси да се запишуваат во stdout при користење на CLI-"
+"алатката. Стандардно: false"
 
 #: ../../source/advanced.rst:449
 msgid "receive"
-msgstr ""
+msgstr "receive"
 
 #: ../../source/advanced.rst:454
 msgid "data_dir"
-msgstr ""
+msgstr "data_dir"
 
 #: ../../source/advanced.rst:454
 msgid ""
 "The path where received files or text messages will be stored. Default: the "
 "'OnionShare' folder of the user's home directory."
 msgstr ""
+"Патеката каде што ќе се чуваат примените датотеки или текстуални пораки. "
+"Стандардно: папката 'OnionShare' во домашната папка на корисникот."
 
 #: ../../source/advanced.rst:455
 msgid "webhook_url"
-msgstr ""
+msgstr "webhook_url"
 
 #: ../../source/advanced.rst:455
 msgid ""
 "A webhook URL that OnionShare will POST to when it receives files or text "
 "messages. Default: null"
 msgstr ""
+"URL-адреса на вебхук на која OnionShare ќе испрати POST кога ќе прими "
+"датотеки или текстуални пораки. Стандардно: null"
 
 #: ../../source/advanced.rst:456
 msgid "disable_text"
-msgstr ""
+msgstr "disable_text"
 
 #: ../../source/advanced.rst:456
 msgid "Whether to disable receiving text messages. Default: false"
-msgstr ""
+msgstr "Дали да се оневозможи примањето текстуални пораки. Стандардно: false"
 
 #: ../../source/advanced.rst:457
 msgid "disable_files"
-msgstr ""
+msgstr "disable_files"
 
 #: ../../source/advanced.rst:457
 msgid "Whether to disable receiving files. Default: false"
-msgstr ""
+msgstr "Дали да се оневозможи примањето датотеки. Стандардно: false"
 
 #: ../../source/advanced.rst:458
 msgid "max_upload_size"
-msgstr ""
+msgstr "max_upload_size"
 
 #: ../../source/advanced.rst:458
 msgid ""
 "Maximum size in bytes of a single upload request (including multipart "
 "overhead). 0 means no limit. Default: 0"
 msgstr ""
+"Максимална големина во бајти на едно барање за прикачување (вклучувајќи го "
+"додатокот од multipart). 0 значи без ограничување. Стандардно: 0"
 
 #: ../../source/advanced.rst:459
 msgid "max_upload_size_total"
-msgstr ""
+msgstr "max_upload_size_total"
 
 #: ../../source/advanced.rst:459
 msgid ""
 "Whether max_upload_size applies to the service's entire lifespan, refusing "
 "all further uploads once the total is reached. Default: false"
 msgstr ""
+"Дали max_upload_size важи за целиот век на услугата, со што се одбиваат сите "
+"понатамошни прикачувања штом ќе се достигне вкупниот износ. Стандардно: false"
 
 #: ../../source/advanced.rst:460
 msgid "total_upload_size"
-msgstr ""
+msgstr "total_upload_size"
 
 #: ../../source/advanced.rst:460
 msgid ""
@@ -883,33 +1088,41 @@ msgid ""
 "limit survives restarts. Managed automatically; set it to 0 to reset the "
 "count. Default: 0"
 msgstr ""
+"Тековен збир на бајти што ги примила услугата, кој се зачувува за "
+"ограничувањето за векот на услугата да важи и по рестартирање. Се управува "
+"автоматски; поставете го на 0 за да го ресетирате бројот. Стандардно: 0"
 
 #: ../../source/advanced.rst:464
 msgid "website"
-msgstr ""
+msgstr "website"
 
 #: ../../source/advanced.rst:469
 msgid "disable_csp"
-msgstr ""
+msgstr "disable_csp"
 
 #: ../../source/advanced.rst:469
 msgid ""
 "If set to ``true``, OnionShare won't set its default Content Security Policy "
 "header for the website. Default: ``false``"
 msgstr ""
+"Ако е поставено на ``true``, OnionShare нема да го постави своето стандардно "
+"заглавие Content Security Policy за веб-страницата. Стандардно: ``false``"
 
 #: ../../source/advanced.rst:470
 msgid "custom_csp"
-msgstr ""
+msgstr "custom_csp"
 
 #: ../../source/advanced.rst:470
 msgid "A custom Content Security Policy header to send instead of the default."
 msgstr ""
+"Сопствено заглавие Content Security Policy што се испраќа наместо "
+"стандардното."
 
 #: ../../source/advanced.rst:476
 msgid "chat"
-msgstr ""
+msgstr "chat"
 
 #: ../../source/advanced.rst:478
 msgid "There are currently no configurable settings for the Chat mode."
 msgstr ""
+"Моментално нема поставки што може да се менуваат за режимот за разговор."

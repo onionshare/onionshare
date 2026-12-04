@@ -6,19 +6,21 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: OnionShare 2.5\n"
-"Report-Msgid-Bugs-To: \n"
+"Report-Msgid-Bugs-To: onionshare-dev@lists.riseup.net\n"
 "POT-Creation-Date: 2026-11-07 11:53+1100\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
+"PO-Revision-Date: 2026-11-30 00:51+0000\n"
+"Last-Translator: stojkovskistefan <stefanstojkovski@gmail.com>\n"
 "Language-Team: none\n"
 "Language: mk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n==1 || n%10==1 ? 0 : 1;\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #: ../../source/features.rst:4
 msgid "How OnionShare Works"
-msgstr ""
+msgstr "Како работи OnionShare"
 
 #: ../../source/features.rst:6
 msgid ""
@@ -26,18 +28,21 @@ msgid ""
 "other people as `Tor <https://www.torproject.org/>`_ `onion services "
 "<https://community.torproject.org/onion-services/>`_."
 msgstr ""
+"Веб-серверите се стартуваат локално на вашиот компјутер и им стануваат "
+"достапни на другите луѓе како `Tor <https://www.torproject.org/>`_ `onion "
+"услуги <https://community.torproject.org/onion-services/>`_."
 
 #: ../../source/features.rst:8
 msgid "By default, OnionShare web addresses are protected with a private key."
-msgstr ""
+msgstr "Стандардно, веб-адресите на OnionShare се заштитени со приватен клуч."
 
 #: ../../source/features.rst:10
 msgid "OnionShare addresses look something like this::"
-msgstr ""
+msgstr "Адресите на OnionShare изгледаат отприлика вака::"
 
 #: ../../source/features.rst:14
 msgid "And private keys might look something like this::"
-msgstr ""
+msgstr "А приватните клучеви може да изгледаат отприлика вака::"
 
 #: ../../source/features.rst:18
 msgid ""
@@ -46,6 +51,10 @@ msgid ""
 "using something less secure like unencrypted email, depending on your "
 "`threat model <https://ssd.eff.org/module/your-security-plan>`_."
 msgstr ""
+"Вие сте одговорни безбедно да ги споделите таа URL-адреса и приватниот клуч "
+"преку комуникациски канал по ваш избор, на пример во шифрирана порака за "
+"разговор, или преку нешто помалку безбедно како нешифрирана е-пошта, зависно "
+"од вашиот `модел на закани <https://ssd.eff.org/module/your-security-plan>`_."
 
 #: ../../source/features.rst:20
 msgid ""
@@ -54,6 +63,10 @@ msgid ""
 "Tor Browser will then prompt for the private key, which the people can also "
 "then copy and paste in."
 msgstr ""
+"Луѓето на кои им ја испраќате URL-адресата потоа ја копираат и ја залепуваат "
+"во својот `Tor Browser <https://www.torproject.org/>`_ за да пристапат до "
+"услугата на OnionShare. Tor Browser потоа ќе побара приватен клуч, кој "
+"луѓето исто така можат да го копираат и залепат."
 
 #: ../../source/features.rst:24
 msgid ""
@@ -62,6 +75,11 @@ msgid ""
 "laptop is unsuspended and on the internet again. OnionShare works best when "
 "working with people in real-time."
 msgstr ""
+"Ако OnionShare го стартувате на лаптопот за да испратите датотеки некому, а "
+"потоа го ставите лаптопот во мирување пред датотеките да се испратат, "
+"услугата нема да биде достапна сè додека лаптопот не се разбуди и не се "
+"поврзе повторно на интернет. OnionShare работи најдобро кога соработувате со "
+"луѓе во реално време."
 
 #: ../../source/features.rst:26
 msgid ""
@@ -71,10 +89,15 @@ msgid ""
 "services too, it also protects your anonymity. See the :doc:`security design "
 "</security>` for more info."
 msgstr ""
+"Бидејќи вашиот компјутер е веб-серверот, *ниедна трета страна не може да "
+"пристапи до ништо што се случува во OnionShare*, дури ни развивачите на "
+"OnionShare. Целосно е приватно. И бидејќи OnionShare се темели на onion "
+"услугите на Tor, тој ја штити и вашата анонимност. Повеќе информации има во "
+":doc:`безбедносниот дизајн </security>`."
 
 #: ../../source/features.rst:29
 msgid "Share Files"
-msgstr ""
+msgstr "Споделување датотеки"
 
 #: ../../source/features.rst:31
 msgid ""
@@ -82,12 +105,17 @@ msgid ""
 "anonymously. Open a share tab, drag in the files and folders you wish to "
 "share, and click \"Start sharing\"."
 msgstr ""
+"Со OnionShare можете безбедно и анонимно да испраќате датотеки и папки на "
+"луѓе. Отворете јазиче за споделување, повлечете ги датотеките и папките што "
+"сакате да ги споделите и кликнете „Започни споделување“."
 
 #: ../../source/features.rst:35 ../../source/features.rst:151
 msgid ""
 "After you add files, you'll see some settings. Make sure you choose the "
 "setting you're interested in before you start sharing."
 msgstr ""
+"Откако ќе додадете датотеки, ќе видите неколку поставки. Изберете ја "
+"поставката што ве интересира пред да започнете со споделување."
 
 #: ../../source/features.rst:39
 msgid ""
@@ -96,6 +124,11 @@ msgid ""
 "allow multiple people to download them, uncheck the \"Stop sharing after "
 "files have been sent (uncheck to allow downloading individual files)\" box."
 msgstr ""
+"Штом некој ќе заврши со преземањето на вашите датотеки, OnionShare "
+"автоматски ќе го запре серверот и ќе ја отстрани веб-страницата од интернет. "
+"За да дозволите повеќе луѓе да ги преземат, отштиклирајте го полето „Запри "
+"го споделувањето откако ќе се испратат датотеките (отштиклирајте за да "
+"дозволите преземање поединечни датотеки)“."
 
 #: ../../source/features.rst:42
 msgid ""
@@ -103,6 +136,9 @@ msgid ""
 "individual files you share rather than a single compressed version of all "
 "the files."
 msgstr ""
+"Исто така, ако го отштиклирате ова поле, луѓето ќе можат да ги преземаат "
+"поединечните датотеки што ги споделувате, наместо една компресирана верзија "
+"на сите датотеки."
 
 #: ../../source/features.rst:44
 msgid ""
@@ -111,6 +147,11 @@ msgid ""
 "website down. You can also click the \"↑\" icon in the top-right corner to "
 "show the history and progress of people downloading files from you."
 msgstr ""
+"Кога ќе бидете подготвени за споделување, кликнете на копчето „Започни "
+"споделување“. Секогаш можете да кликнете „Запри споделување“ или да излезете "
+"од OnionShare, со што веб-страницата веднаш се симнува. Можете и да кликнете "
+"на иконата „↑“ во горниот десен агол за да ги видите историјата и напредокот "
+"на луѓето што преземаат датотеки од вас."
 
 #: ../../source/features.rst:48
 msgid ""
@@ -119,6 +160,10 @@ msgid ""
 "stay secure, or the person is otherwise exposed to danger, use an encrypted "
 "messaging app."
 msgstr ""
+"Сега кога имате OnionShare, копирајте ги адресата и приватниот клуч и "
+"испратете ги на лицето што сакате да ги прими датотеките. Ако датотеките "
+"треба да останат безбедни или ако лицето е на друг начин изложено на "
+"опасност, користете апликација за шифрирани пораки."
 
 #: ../../source/features.rst:50
 msgid ""
@@ -126,34 +171,45 @@ msgid ""
 "the private key, the files can be downloaded directly from your computer by "
 "clicking the \"Download Files\" link in the corner."
 msgstr ""
+"Тоа лице потоа треба да ја вчита адресата во Tor Browser. Откако ќе се "
+"најави со приватниот клуч, датотеките може да се преземат директно од вашиот "
+"компјутер со кликнување на врската „Download Files“ во аголот."
 
 #: ../../source/features.rst:55
 msgid "Download a Share"
-msgstr ""
+msgstr "Преземање споделување"
 
 #: ../../source/features.rst:57
 msgid ""
 "Starting with OnionShare 2.7, you can use Download Mode to download files "
 "from someone else's OnionShare directly in your own OnionShare."
 msgstr ""
+"Од OnionShare 2.7 можете да го користите режимот на преземање за да "
+"преземате датотеки од туѓ OnionShare директно во вашиот OnionShare."
 
 #: ../../source/features.rst:59
 msgid ""
 "This means that if you have OnionShare, you don't need to use Tor Browser to "
 "download a share from another OnionShare."
 msgstr ""
+"Тоа значи дека ако имате OnionShare, не мора да користите Tor Browser за да "
+"преземете споделување од друг OnionShare."
 
 #: ../../source/features.rst:61
 msgid ""
 "OnionShare connects to the share over the Tor network, so you can receive "
 "the files entirely within the application."
 msgstr ""
+"OnionShare се поврзува со споделувањето преку мрежата Tor, па датотеките "
+"можете да ги примите целосно во апликацијата."
 
 #: ../../source/features.rst:63
 msgid ""
 "Open a 'download' tab in OnioNShare, and paste the OnionShare address that "
 "you were sent."
 msgstr ""
+"Отворете јазиче за „преземање“ во OnionShare и залепете ја адресата на "
+"OnionShare што ви ја испратија."
 
 #: ../../source/features.rst:65
 msgid ""
@@ -161,12 +217,17 @@ msgid ""
 "Key?\" and paste it into the private key field. This lets you download from "
 "shares protected with Tor client authentication."
 msgstr ""
+"Ако ви испратија и приватен клуч, штиклирајте „Дали ви испратија и приватен "
+"клуч?“ и залепете го во полето за приватен клуч. Така можете да преземате од "
+"споделувања заштитени со автентикација на клиентот на Tor."
 
 #: ../../source/features.rst:67
 msgid ""
 "You can browse for a folder to save the downloaded files. When you are "
 "ready, click \"Start downloading\"."
 msgstr ""
+"Можете да изберете папка во која ќе се зачувуваат преземените датотеки. Кога "
+"ќе бидете подготвени, кликнете „Започни преземање“."
 
 #: ../../source/features.rst:72
 msgid ""
@@ -175,10 +236,14 @@ msgid ""
 "of the files and folders in the share. Support for choosing individual files "
 "to download is planned for a future release."
 msgstr ""
+"OnionShare го презема целото споделување како една ZIP-датотека, преку "
+"патеката ``/download`` на споделувањето. Тоа значи дека преземањето ќе ги "
+"вклучи сите датотеки и папки во споделувањето. Изборот на поединечни "
+"датотеки за преземање е планиран за некое идно издание."
 
 #: ../../source/features.rst:76
 msgid "Download a share periodically"
-msgstr ""
+msgstr "Периодично преземање споделување"
 
 #: ../../source/features.rst:78
 msgid ""
@@ -189,6 +254,13 @@ msgid ""
 "downloading\". OnionShare downloads the share immediately, then repeats the "
 "download from the same address at the interval you chose."
 msgstr ""
+"Ако некој долго време води OnionShare и ги ажурира датотеките што ги "
+"споделува, можете повеќепати да го преземате споделувањето за да ја "
+"одржувате вашата копија ажурна. Штиклирајте „Периодично проверувај ја URL-"
+"адресата на OnionShare и преземај го споделувањето (во минути)“ и поставете "
+"интервал од најмалку една минута пред да кликнете „Започни преземање“. "
+"OnionShare веднаш го презема споделувањето, а потоа го повторува преземањето "
+"од истата адреса во интервалот што сте го избрале."
 
 #: ../../source/features.rst:82
 msgid ""
@@ -196,6 +268,9 @@ msgid ""
 "separate copy if you want to keep an earlier version. You can click \"Stop "
 "downloading\" to stop polling."
 msgstr ""
+"Секое успешно преземање ја презапишува претходната ZIP-датотека, па "
+"зачувајте посебна копија ако сакате да ја задржите претходната верзија. "
+"Можете да кликнете „Запри преземање“ за да ја запрете периодичната проверка."
 
 #: ../../source/features.rst:85
 msgid ""
@@ -205,10 +280,16 @@ msgid ""
 "downloads. They can also save the tab (see :ref:`save_tabs`) to keep the "
 "same OnionShare address between sessions."
 msgstr ""
+"Лицето што ги споделува датотеките треба да го остави својот OnionShare да "
+"работи и во своето јазиче за споделување да го отштиклира „Запри го "
+"споделувањето откако ќе се испратат датотеките (отштиклирајте за да "
+"дозволите преземање поединечни датотеки)“ за да дозволи повторени преземања. "
+"Може и да го зачува јазичето (видете :ref:`save_tabs`) за да ја задржи "
+"истата адреса на OnionShare меѓу сесиите."
 
 #: ../../source/features.rst:89
 msgid "Receive Files and Messages"
-msgstr ""
+msgstr "Примање датотеки и пораки"
 
 #: ../../source/features.rst:91
 msgid ""
@@ -216,11 +297,17 @@ msgid ""
 "directly to your computer, essentially turning it into an anonymous dropbox. "
 "Open a receive tab and choose the settings that you want."
 msgstr ""
+"Со OnionShare можете да им дозволите на луѓето анонимно да испраќаат "
+"датотеки и пораки директно на вашиот компјутер, со што тој всушност станува "
+"анонимно сандаче. Отворете јазиче за примање и изберете ги поставките што ги "
+"сакате."
 
 #: ../../source/features.rst:96
 msgid ""
 "You can browse for a folder to save messages and files that get submitted."
 msgstr ""
+"Можете да изберете папка во која ќе се зачувуваат испратените пораки и "
+"датотеки."
 
 #: ../../source/features.rst:98
 msgid ""
@@ -228,6 +315,10 @@ msgid ""
 "uploads, and you can check \"Disable uploading files\" if you want to only "
 "allow submitting text messages, like for an anonymous contact form."
 msgstr ""
+"Можете да штиклирате „Оневозможи испраќање текст“ ако сакате да дозволите "
+"само прикачување датотеки, а можете да штиклирате „Оневозможи прикачување "
+"датотеки“ ако сакате да дозволите само испраќање текстуални пораки, на "
+"пример за анонимен формулар за контакт."
 
 #: ../../source/features.rst:100
 msgid ""
@@ -243,6 +334,18 @@ msgid ""
 "service, @webhookbot will send you a message on Keybase letting you know as "
 "soon as it happens."
 msgstr ""
+"Можете да штиклирате „Користи вебхук за известувања“, па да изберете URL-"
+"адреса на вебхук ако сакате да бидете известени кога некој ќе испрати "
+"датотеки или пораки до вашата услуга на OnionShare. Ако ја користите оваа "
+"функција, OnionShare ќе испраќа HTTP POST-барање до таа URL-адреса секогаш "
+"кога некој ќе испрати датотеки или пораки. На пример, ако сакате да добивате "
+"шифрирани текстуални пораки во апликацијата за пораки `Keybase <https://"
+"keybase.io/>`_, можете да започнете разговор со `@webhookbot <https://"
+"keybase.io/webhookbot>`_, да напишете ``!webhook create onionshare-alerts`` "
+"и тој ќе ви одговори со URL-адреса. Користете ја како URL-адреса на вебхукот "
+"за известувања. Ако некој прикачи датотека на вашата услуга во режим на "
+"примање, @webhookbot ќе ви испрати порака на Keybase и ќе ве извести штом "
+"тоа ќе се случи."
 
 #: ../../source/features.rst:105
 msgid ""
@@ -250,16 +353,22 @@ msgid ""
 "service. Anyone loading this address in their Tor Browser will be able to "
 "submit files and messages which get uploaded to your computer."
 msgstr ""
+"Кога ќе бидете подготвени, кликнете „Започни режим на примање“. Со тоа се "
+"стартува услугата на OnionShare. Секој што ќе ја вчита оваа адреса во својот "
+"Tor Browser ќе може да испраќа датотеки и пораки што се прикачуваат на "
+"вашиот компјутер."
 
 #: ../../source/features.rst:109
 msgid ""
 "You can also click the down \"↓\" icon in the top-right corner to show the "
 "history and progress of people sending files to you."
 msgstr ""
+"Можете и да кликнете на иконата „↓“ во горниот десен агол за да ги видите "
+"историјата и напредокот на луѓето што ви испраќаат датотеки."
 
 #: ../../source/features.rst:111
 msgid "Here is what it looks like for someone sending you files and messages."
-msgstr ""
+msgstr "Еве како изгледа тоа за некој што ви испраќа датотеки и пораки."
 
 #: ../../source/features.rst:115
 msgid ""
@@ -268,6 +377,10 @@ msgid ""
 "computer, automatically organized into separate subfolders based on the time "
 "that the files get uploaded."
 msgstr ""
+"Кога некој ќе испрати датотеки или пораки до вашата услуга за примање, тие "
+"стандардно се зачувуваат во папка наречена ``OnionShare`` во домашната папка "
+"на вашиот компјутер, автоматски распоредени во посебни подпапки според "
+"времето кога датотеките се прикачени."
 
 #: ../../source/features.rst:117
 msgid ""
@@ -277,10 +390,15 @@ msgid ""
 "quite as secure version of `SecureDrop <https://securedrop.org/>`_, the "
 "whistleblower submission system."
 msgstr ""
+"Поставувањето услуга за примање со OnionShare е корисно за новинари и други "
+"на кои им треба безбедно да примаат документи од анонимни извори. Кога се "
+"користи вака, OnionShare е нешто како олеснета, поедноставна и не баш толку "
+"безбедна верзија на `SecureDrop <https://securedrop.org/>`_, системот преку "
+"кој укажувачите доставуваат материјали."
 
 #: ../../source/features.rst:120
 msgid "Use at your own risk"
-msgstr ""
+msgstr "Користете на сопствен ризик"
 
 #: ../../source/features.rst:122
 msgid ""
@@ -289,6 +407,10 @@ msgid ""
 "service. OnionShare does not add any safety mechanisms to protect your "
 "system from malicious files."
 msgstr ""
+"Исто како со злонамерните прилози во е-пошта, можно е некој да се обиде да "
+"го нападне вашиот компјутер со прикачување злонамерна датотека на вашата "
+"услуга на OnionShare. OnionShare не додава никакви безбедносни механизми што "
+"би го заштитиле вашиот систем од злонамерни датотеки."
 
 #: ../../source/features.rst:124
 msgid ""
@@ -298,15 +420,23 @@ msgid ""
 "untrusted documents by opening them in `Tails <https://tails.net/>`_ or in a "
 "`Qubes <https://qubes-os.org/>`_ disposableVM."
 msgstr ""
+"Ако преку OnionShare примите документ од Office или PDF, можете да ги "
+"претворите во PDF-документи што се безбедни за отворање со `Dangerzone "
+"<https://dangerzone.rocks/>`_. Можете да се заштитите и кога отворате "
+"недоверливи документи така што ќе ги отворите во `Tails <https://tails.net/>"
+"`_ или во еднократна виртуелна машина (disposableVM) на `Qubes <https://"
+"qubes-os.org/>`_."
 
 #: ../../source/features.rst:126
 msgid ""
 "However, it is always safe to open text messages sent through OnionShare."
 msgstr ""
+"Сепак, текстуалните пораки испратени преку OnionShare секогаш се безбедни за "
+"отворање."
 
 #: ../../source/features.rst:129
 msgid "Tips for running a receive service"
-msgstr ""
+msgstr "Совети за водење услуга за примање"
 
 #: ../../source/features.rst:131
 msgid ""
@@ -314,6 +444,10 @@ msgid ""
 "recommended you do so on a separate, dedicated computer always powered on "
 "and connected to the internet, and not on the one you use on a regular basis."
 msgstr ""
+"Ако сакате да хостирате сопствено анонимно сандаче со OnionShare, "
+"препорачливо е тоа да го правите на посебен, наменски компјутер што е "
+"секогаш вклучен и поврзан на интернет, а не на оној што го користите "
+"секојдневно."
 
 #: ../../source/features.rst:133
 msgid ""
@@ -322,10 +456,15 @@ msgid ""
 "(see :ref:`turn_off_private_key`). It's also a good idea to give it a custom "
 "title (see :ref:`custom_titles`)."
 msgstr ""
+"Ако имате намера да ја ставите адресата на OnionShare на вашата веб-страница "
+"или профилите на социјалните мрежи, зачувајте го јазичето (видете "
+":ref:`save_tabs`) и стартувајте го како јавна услуга (видете "
+":ref:`turn_off_private_key`). Добро е да му дадете и сопствен наслов (видете "
+":ref:`custom_titles`)."
 
 #: ../../source/features.rst:136
 msgid "Other caveats to be aware of in Receive Mode"
-msgstr ""
+msgstr "Други работи на кои треба да внимавате во режимот на примање"
 
 #: ../../source/features.rst:138
 msgid ""
@@ -334,10 +473,14 @@ msgid ""
 "mode. Try Bronze or Gold to see if you are able to upload a message or a "
 "file."
 msgstr ""
+"Има пријави дека OnionBrowser на уреди со iOS не може да прикачува датотеки "
+"на OnionShare во режим на примање кога работи во безбедносниот режим „Silver"
+"“. Обидете се со Bronze или Gold за да видите дали можете да прикачите "
+"порака или датотека."
 
 #: ../../source/features.rst:141
 msgid "Host a Website"
-msgstr ""
+msgstr "Хостирање веб-страница"
 
 #: ../../source/features.rst:143
 msgid ""
@@ -345,6 +488,10 @@ msgid ""
 "files and folders that make up the static content there, and click \"Start "
 "sharing\" when you are ready."
 msgstr ""
+"За да хостирате статична HTML веб-страница со OnionShare, отворете јазиче за "
+"веб-страница, повлечете ги таму датотеките и папките што ја сочинуваат "
+"статичната содржина и кликнете „Започни споделување“ кога ќе бидете "
+"подготвени."
 
 #: ../../source/features.rst:147
 msgid ""
@@ -354,16 +501,25 @@ msgid ""
 "supports hosting *static* websites. It can't host websites that execute code "
 "or use databases. So you can't for example use WordPress.)"
 msgstr ""
+"Ако додадете датотека ``index.html``, таа ќе се прикаже кога некој ќе ја "
+"вчита вашата веб-страница. Треба да ги вклучите и сите други HTML-датотеки, "
+"CSS-датотеки, JavaScript-датотеки и слики што ја сочинуваат веб-страницата. "
+"(OnionShare поддржува хостирање само *статични* веб-страници. Не може да "
+"хостира веб-страници што извршуваат код или користат бази на податоци. "
+"Затоа, на пример, не можете да користите WordPress.)"
 
 #: ../../source/features.rst:149
 msgid ""
 "If you don't have an ``index.html`` file, it will show a directory listing "
 "instead, and people loading it can look through the files and download them."
 msgstr ""
+"Ако немате датотека ``index.html``, наместо тоа ќе се прикаже список на "
+"содржината на папката, а луѓето што ќе ја вчитаат ќе можат да ги разгледаат "
+"датотеките и да ги преземат."
 
 #: ../../source/features.rst:156
 msgid "Content Security Policy"
-msgstr ""
+msgstr "Content Security Policy"
 
 #: ../../source/features.rst:158
 msgid ""
@@ -372,12 +528,18 @@ msgid ""
 "header. However, this prevents third-party content from loading inside the "
 "web page."
 msgstr ""
+"Стандардно, OnionShare помага да се заштити вашата веб-страница со тоа што "
+"поставува строго заглавие `Content Security Policy <https://en.wikipedia.org/"
+"wiki/Content_Security_Policy>`_. Сепак, тоа спречува вчитување содржина од "
+"трети страни во веб-страницата."
 
 #: ../../source/features.rst:160
 msgid ""
 "If you want to load content from third-party websites, like assets or "
 "JavaScript libraries from CDNs, you have two options:"
 msgstr ""
+"Ако сакате да вчитувате содржина од веб-страници на трети страни, на пример "
+"ресурси или JavaScript-библиотеки од CDN, имате две можности:"
 
 #: ../../source/features.rst:162
 msgid ""
@@ -385,14 +547,18 @@ msgid ""
 "\"Don't send Content Security Policy header (allows your website to use "
 "third-party resources)\" box before starting the service."
 msgstr ""
+"Можете да го оневозможите испраќањето заглавие Content Security Policy со "
+"тоа што ќе го штиклирате полето „Не испраќај стандардно заглавие Content "
+"Security Policy (дозволува вашата веб-страница да користи ресурси од трети "
+"страни)“ пред да ја стартувате услугата."
 
 #: ../../source/features.rst:163
 msgid "You can send a custom Content Security Policy header."
-msgstr ""
+msgstr "Можете да испраќате сопствено заглавие Content Security Policy."
 
 #: ../../source/features.rst:166
 msgid "Tips for running a website service"
-msgstr ""
+msgstr "Совети за водење веб-страница"
 
 #: ../../source/features.rst:168
 msgid ""
@@ -403,22 +569,33 @@ msgid ""
 "(see :ref:`save_tabs`) so you can resume the website with the same address "
 "if you close OnionShare and re-open it later."
 msgstr ""
+"Ако сакате да хостирате веб-страница подолго време со OnionShare (а не само "
+"брзо да покажете нешто некому), препорачливо е тоа да го правите на посебен, "
+"наменски компјутер што е секогаш вклучен и поврзан на интернет, а не на оној "
+"што го користите секојдневно. Зачувајте го јазичето (видете "
+":ref:`save_tabs`) за да можете да ја продолжите веб-страницата со истата "
+"адреса ако го затворите OnionShare и подоцна повторно го отворите."
 
 #: ../../source/features.rst:171
 msgid ""
 "If your website is intended for the public, you should run it as a public "
 "service (see :ref:`turn_off_private_key`)."
 msgstr ""
+"Ако вашата веб-страница е наменета за јавноста, треба да ја стартувате како "
+"јавна услуга (видете :ref:`turn_off_private_key`)."
 
 #: ../../source/features.rst:174
 msgid "Chat Anonymously"
-msgstr ""
+msgstr "Анонимен разговор"
 
 #: ../../source/features.rst:176
 msgid ""
 "You can use OnionShare to set up a private, secure chat room that doesn't "
 "log anything. Just open a chat tab and click \"Start chat server\"."
 msgstr ""
+"Со OnionShare можете да поставите приватна, безбедна соба за разговор што не "
+"запишува ништо. Само отворете јазиче за разговор и кликнете „Започни сервер "
+"за разговор“."
 
 #: ../../source/features.rst:180
 msgid ""
@@ -427,6 +604,11 @@ msgid ""
 "important to limit exactly who can join, use an encrypted messaging app to "
 "send out the OnionShare address and private key."
 msgstr ""
+"Откако ќе го стартувате серверот, копирајте ги адресата на OnionShare и "
+"приватниот клуч и испратете ги на луѓето што сакате да бидат во анонимната "
+"соба за разговор. Ако е важно точно да ограничите кој може да влезе, "
+"адресата на OnionShare и приватниот клуч испратете ги преку апликација за "
+"шифрирани пораки."
 
 #: ../../source/features.rst:185
 msgid ""
@@ -435,6 +617,10 @@ msgid ""
 "participate must have their Tor Browser security level set to \"Standard\" "
 "or \"Safer\", instead of \"Safest\"."
 msgstr ""
+"Луѓето можат да влезат во собата за разговор кога ќе ја вчитаат нејзината "
+"адреса на OnionShare во Tor Browser. Собата за разговор бара JavaScript, па "
+"секој што сака да учествува мора да го има нивото на безбедност на Tor "
+"Browser поставено на „Стандардно“ или „Побезбедно“, наместо „Најбезбедно“."
 
 #: ../../source/features.rst:188
 msgid ""
@@ -443,12 +629,18 @@ msgid ""
 "pressing ↵. Since the chat history isn't saved anywhere, it doesn't get "
 "displayed at all, even if others were already chatting in the room."
 msgstr ""
+"Кога некој ќе влезе во собата за разговор, добива случајно име. Може да го "
+"промени името така што ќе внесе ново име во полето на левиот панел и ќе "
+"притисне ↵. Бидејќи историјата на разговорот не се зачувува никаде, таа "
+"воопшто не се прикажува, дури и ако другите веќе разговарале во собата."
 
 #: ../../source/features.rst:194
 msgid ""
 "In an OnionShare chat room, everyone is anonymous. Anyone can change their "
 "name to anything, and there is no way to confirm anyone's identity."
 msgstr ""
+"Во собата за разговор на OnionShare сите се анонимни. Секој може да го смени "
+"своето име во што сака и нема начин да се потврди ничиј идентитет."
 
 #: ../../source/features.rst:197
 msgid ""
@@ -456,16 +648,22 @@ msgid ""
 "only to a small group of trusted friends using encrypted messages, you can "
 "be reasonably confident the people joining the chat room are your friends."
 msgstr ""
+"Сепак, ако создадете соба за разговор на OnionShare и адресата безбедно ја "
+"испратите само на мала група доверливи пријатели преку шифрирани пораки, "
+"можете со голема сигурност да сметате дека луѓето што влегуваат во собата се "
+"вашите пријатели."
 
 #: ../../source/features.rst:200
 msgid "How is this useful?"
-msgstr ""
+msgstr "Каква корист има од ова?"
 
 #: ../../source/features.rst:202
 msgid ""
 "If you need to already be using an encrypted messaging app, what's the point "
 "of an OnionShare chat room to begin with? It leaves less traces."
 msgstr ""
+"Ако веќе треба да користите апликација за шифрирани пораки, која е поентата "
+"на собата за разговор на OnionShare? Остава помалку траги."
 
 #: ../../source/features.rst:204
 msgid ""
@@ -477,6 +675,13 @@ msgid ""
 "databases) they may have been saved to. OnionShare chat rooms don't store "
 "any messages anywhere, so the problem is reduced to a minimum."
 msgstr ""
+"Ако, на пример, испратите порака во група на Signal, копија од пораката "
+"завршува на секој уред (паметните телефони, и компјутерите ако го поставиле "
+"Signal Desktop) на секој член на групата. Дури и ако се вклучени пораките "
+"што исчезнуваат, тешко е да се потврди дека сите копии од пораките навистина "
+"се избришани од сите уреди и од сите други места (како бази на податоци за "
+"известувања) каде што можеби се зачувани. Собите за разговор на OnionShare "
+"не чуваат никакви пораки никаде, па проблемот е сведен на минимум."
 
 #: ../../source/features.rst:207
 msgid ""
@@ -486,10 +691,15 @@ msgid ""
 "journalist using a disposable email address, and then wait for the "
 "journalist to join the chat room, all without compromosing their anonymity."
 msgstr ""
+"Собите за разговор на OnionShare можат да бидат корисни и за луѓе што сакаат "
+"анонимно и безбедно да разговараат со некого без да создаваат сметки. На "
+"пример, извор може да му испрати адреса на OnionShare на новинар преку "
+"еднократна адреса за е-пошта, па да чека новинарот да влезе во собата за "
+"разговор, а сето тоа без да ја загрози својата анонимност."
 
 #: ../../source/features.rst:211
 msgid "How does the encryption work?"
-msgstr ""
+msgstr "Како работи шифрирањето?"
 
 #: ../../source/features.rst:213
 msgid ""
@@ -499,9 +709,16 @@ msgid ""
 "through the E2EE onion connection, which then sends it to all other members "
 "of the chat room using WebSockets, through their E2EE onion connections."
 msgstr ""
+"Бидејќи OnionShare се потпира на onion услугите на Tor, сите врски меѓу Tor "
+"Browser и OnionShare се шифрирани од крај до крај (E2EE). Кога некој ќе "
+"објави порака во собата за разговор на OnionShare, ја испраќа до серверот "
+"преку E2EE onion-врската, а серверот потоа ја испраќа до сите други членови "
+"на собата преку WebSockets, преку нивните E2EE onion-врски."
 
 #: ../../source/features.rst:215
 msgid ""
 "OnionShare doesn't implement any chat encryption on its own. It relies on "
 "the Tor onion service's encryption instead."
 msgstr ""
+"OnionShare самиот не применува никакво шифрирање на разговорот. Наместо тоа, "
+"се потпира на шифрирањето на onion услугата на Tor."

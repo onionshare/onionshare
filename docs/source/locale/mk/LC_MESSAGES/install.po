@@ -6,72 +6,79 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: OnionShare 2.5\n"
-"Report-Msgid-Bugs-To: \n"
+"Report-Msgid-Bugs-To: onionshare-dev@lists.riseup.net\n"
 "POT-Creation-Date: 2026-11-07 11:53+1100\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
+"PO-Revision-Date: 2026-11-30 00:51+0000\n"
+"Last-Translator: stojkovskistefan <stefanstojkovski@gmail.com>\n"
 "Language-Team: none\n"
 "Language: mk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n==1 || n%10==1 ? 0 : 1;\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #: ../../source/install.rst:2
 msgid "Installation"
-msgstr ""
+msgstr "Инсталација"
 
 #: ../../source/install.rst:5
 msgid "Windows or macOS"
-msgstr ""
+msgstr "Windows или macOS"
 
 #: ../../source/install.rst:7
 msgid ""
 "You can download OnionShare for Windows and macOS from the `OnionShare "
 "website <https://onionshare.org/>`_."
 msgstr ""
+"OnionShare за Windows и macOS можете да го преземете од `веб-страницата на "
+"OnionShare <https://onionshare.org/>`_."
 
 #: ../../source/install.rst:12
 msgid "Mobile"
-msgstr ""
+msgstr "Мобилни уреди"
 
 #: ../../source/install.rst:14
 msgid "You can download OnionShare for Mobile from the follow links"
-msgstr ""
+msgstr "OnionShare за мобилни уреди можете да го преземете од следниве врски"
 
 #: ../../source/install.rst:16
 msgid "Android"
-msgstr ""
+msgstr "Android"
 
 #: ../../source/install.rst:17
 msgid ""
 "Google Play: https://play.google.com/store/apps/details?"
 "id=org.onionshare.android"
 msgstr ""
+"Google Play: https://play.google.com/store/apps/"
+"details?id=org.onionshare.android"
 
 #: ../../source/install.rst:18
 msgid "F-Droid: https://github.com/onionshare/onionshare-android-nightly"
-msgstr ""
+msgstr "F-Droid: https://github.com/onionshare/onionshare-android-nightly"
 
 #: ../../source/install.rst:20
 msgid "iOS"
-msgstr ""
+msgstr "iOS"
 
 #: ../../source/install.rst:21
 msgid "Apple App Store: https://apps.apple.com/app/onionshare/id1601890129"
-msgstr ""
+msgstr "Apple App Store: https://apps.apple.com/app/onionshare/id1601890129"
 
 #: ../../source/install.rst:22
 msgid ""
 "Direct IPA download: https://github.com/onionshare/onionshare-ios/releases"
 msgstr ""
+"Директно преземање IPA: https://github.com/onionshare/onionshare-ios/releases"
 
 #: ../../source/install.rst:23
 msgid "Testflight: https://testflight.apple.com/join/ZCJeY65W"
-msgstr ""
+msgstr "Testflight: https://testflight.apple.com/join/ZCJeY65W"
 
 #: ../../source/install.rst:27
 msgid "Linux"
-msgstr ""
+msgstr "Linux"
 
 #: ../../source/install.rst:29
 msgid ""
@@ -80,6 +87,10 @@ msgid ""
 "<https://snapcraft.io/>`_ package. Flatpak and Snapcraft ensure that you'll "
 "always use the newest version and run OnionShare inside of a sandbox."
 msgstr ""
+"Има различни начини да се инсталира OnionShare на Linux, но препорачаниот "
+"начин е да се користи пакетот `Flatpak <https://flatpak.org/>`_ или `Snap "
+"<https://snapcraft.io/>`_. Flatpak и Snapcraft осигуруваат дека секогаш ќе "
+"ја користите најновата верзија и дека OnionShare ќе работи во песочник."
 
 #: ../../source/install.rst:32
 msgid ""
@@ -87,26 +98,34 @@ msgid ""
 "support, but which you use is up to you. Both work in all Linux "
 "distributions."
 msgstr ""
+"Ubuntu има вградена поддршка за Snapcraft, а Fedora доаѓа со поддршка за "
+"Flatpak, но што ќе користите зависи од вас. И двата работат на сите "
+"дистрибуции на Linux."
 
 #: ../../source/install.rst:34
 msgid ""
 "**Install OnionShare using Flatpak**: https://flathub.org/apps/details/"
 "org.onionshare.OnionShare"
 msgstr ""
+"**Инсталирајте го OnionShare со Flatpak**: https://flathub.org/apps/details/"
+"org.onionshare.OnionShare"
 
 #: ../../source/install.rst:36
 msgid "**Install OnionShare using Snapcraft**: https://snapcraft.io/onionshare"
 msgstr ""
+"**Инсталирајте го OnionShare со Snapcraft**: https://snapcraft.io/onionshare"
 
 #: ../../source/install.rst:38
 msgid ""
 "You can also download and install PGP-signed ``.flatpak`` or ``.snap`` "
 "packages from https://onionshare.org/dist/ if you prefer."
 msgstr ""
+"Ако сакате, можете да преземете и да инсталирате и пакети ``.flatpak`` или "
+"``.snap`` потпишани со PGP од https://onionshare.org/dist/."
 
 #: ../../source/install.rst:41
 msgid "Manual Flatpak Installation"
-msgstr ""
+msgstr "Рачна инсталација со Flatpak"
 
 #: ../../source/install.rst:43
 msgid ""
@@ -114,11 +133,14 @@ msgid ""
 "signed `single-file bundle <https://docs.flatpak.org/en/latest/single-file-"
 "bundles.html>`_, you can do so like this:"
 msgstr ""
+"Ако сакате OnionShare да го инсталирате рачно со Flatpak преку `пакетот во "
+"една датотека <https://docs.flatpak.org/en/latest/single-file-bundles.html>"
+"`_ потпишан со PGP, можете да го направите тоа вака:"
 
 #: ../../source/install.rst:45
 msgid ""
 "Install Flatpak by following the instructions at https://flatpak.org/setup/."
-msgstr ""
+msgstr "Инсталирајте Flatpak според упатствата на https://flatpak.org/setup/."
 
 #: ../../source/install.rst:46
 msgid ""
@@ -127,18 +149,26 @@ msgid ""
 "won't be downloading OnionShare from Flathub, OnionShare depends on some "
 "packages that are only available there."
 msgstr ""
+"Додајте го репозиториумот Flathub со командата ``flatpak remote-add --if-not-"
+"exists flathub https://flathub.org/repo/flathub.flatpakrepo``. Иако "
+"OnionShare нема да го преземате од Flathub, OnionShare зависи од некои "
+"пакети што се достапни само таму."
 
 #: ../../source/install.rst:47
 msgid ""
 "Go to https://onionshare.org/dist/, choose the latest version of OnionShare, "
 "and download the ``.flatpak`` and ``.flatpak.asc`` files."
 msgstr ""
+"Одете на https://onionshare.org/dist/, изберете ја најновата верзија на "
+"OnionShare и преземете ги датотеките ``.flatpak`` и ``.flatpak.asc``."
 
 #: ../../source/install.rst:48
 msgid ""
 "Verify the PGP signature of the ``.flatpak`` file. See :ref:`verifying_sigs` "
 "for more info."
 msgstr ""
+"Проверете го PGP-потписот на датотеката ``.flatpak``. Повеќе информации има "
+"во :ref:`verifying_sigs`."
 
 #: ../../source/install.rst:49
 msgid ""
@@ -146,38 +176,51 @@ msgid ""
 "VERSION.flatpak``. Replace ``VERSION`` with the version number of the file "
 "you downloaded."
 msgstr ""
+"Инсталирајте ја датотеката ``.flatpak`` со командата ``flatpak install "
+"OnionShare-VERSION.flatpak``. Заменете го ``VERSION`` со бројот на верзијата "
+"на датотеката што ја преземавте."
 
 #: ../../source/install.rst:51
 msgid "You can run OnionShare with: `flatpak run org.onionshare.OnionShare`."
 msgstr ""
+"OnionShare можете да го стартувате со: `flatpak run "
+"org.onionshare.OnionShare`."
 
 #: ../../source/install.rst:54
 msgid "Manual Snapcraft Installation"
-msgstr ""
+msgstr "Рачна инсталација со Snapcraft"
 
 #: ../../source/install.rst:56
 msgid ""
 "If you'd like to install OnionShare manually with Snapcraft using the PGP-"
 "signed Snapcraft package, you can do so like this:"
 msgstr ""
+"Ако сакате OnionShare да го инсталирате рачно со Snapcraft преку пакетот за "
+"Snapcraft потпишан со PGP, можете да го направите тоа вака:"
 
 #: ../../source/install.rst:58
 msgid ""
 "Install Snapcraft by following the instructions at https://snapcraft.io/docs/"
 "installing-snapd."
 msgstr ""
+"Инсталирајте Snapcraft според упатствата на https://snapcraft.io/docs/"
+"installing-snapd."
 
 #: ../../source/install.rst:59
 msgid ""
 "Go to https://onionshare.org/dist/, choose the latest version of OnionShare, "
 "and download the ``.snap`` and ``.snap.asc`` files."
 msgstr ""
+"Одете на https://onionshare.org/dist/, изберете ја најновата верзија на "
+"OnionShare и преземете ги датотеките ``.snap`` и ``.snap.asc``."
 
 #: ../../source/install.rst:60
 msgid ""
 "Verify the PGP signature of the ``.snap`` file. See :ref:`verifying_sigs` "
 "for more info."
 msgstr ""
+"Проверете го PGP-потписот на датотеката ``.snap``. Повеќе информации има во "
+":ref:`verifying_sigs`."
 
 #: ../../source/install.rst:61
 msgid ""
@@ -187,24 +230,32 @@ msgid ""
 "package is not signed by the Snapcraft store, however you did verify its PGP "
 "signature, so you know it's legitimate."
 msgstr ""
+"Инсталирајте ја датотеката ``.snap`` со командата ``snap install --dangerous "
+"onionshare_VERSION_amd64.snap``. Заменете го ``VERSION`` со бројот на "
+"верзијата на датотеката што ја преземавте. Мора да користите `--dangerous` "
+"бидејќи пакетот не е потпишан од продавницата Snapcraft, но вие го "
+"проверивте неговиот PGP-потпис, па знаете дека е легитимен."
 
 #: ../../source/install.rst:63
 msgid "You can run OnionShare with: `snap run onionshare`."
-msgstr ""
+msgstr "OnionShare можете да го стартувате со: `snap run onionshare`."
 
 #: ../../source/install.rst:68
 msgid "Command-line only"
-msgstr ""
+msgstr "Само командна линија"
 
 #: ../../source/install.rst:70
 msgid ""
 "You can install just the command-line version of OnionShare on any operating "
 "system using the Python package manager ``pip``. :ref:`cli` has more info."
 msgstr ""
+"Само верзијата на OnionShare за командна линија можете да ја инсталирате на "
+"кој било оперативен систем со менаџерот на пакети за Python ``pip``. Повеќе "
+"информации има во :ref:`cli`."
 
 #: ../../source/install.rst:75
 msgid "FreeBSD"
-msgstr ""
+msgstr "FreeBSD"
 
 #: ../../source/install.rst:77
 msgid ""
@@ -214,6 +265,11 @@ msgid ""
 "use OnionShare on a FreeBSD operating system, please be aware that it's "
 "**NOT** officially supported by the OnionShare project."
 msgstr ""
+"Иако не е официјално развиван за оваа платформа, OnionShare може да се "
+"инсталира и на `FreeBSD <https://freebsd.org/>`_. Достапен е преку неговата "
+"колекција портови или како претходно изграден пакет. Ако одлучите да го "
+"инсталирате и користите OnionShare на оперативниот систем FreeBSD, имајте "
+"предвид дека проектот OnionShare **НЕ** го поддржува официјално."
 
 #: ../../source/install.rst:79
 msgid ""
@@ -224,18 +280,24 @@ msgid ""
 "you wish to check changes related to this platform, please refer to the "
 "following resources:"
 msgstr ""
+"Иако не ги нудат и официјално не ги одржуваат развивачите на OnionShare, "
+"пакетите и портовите за FreeBSD го преземаат и го проверуваат изворниот код "
+"од официјалниот репозиториум на OnionShare (или неговите официјални пакети "
+"за изданија од `PyPI <https://pypi.org/project/onionshare-cli/>`_). Ако "
+"сакате да ги проверите промените поврзани со оваа платформа, погледнете ги "
+"следниве ресурси:"
 
 #: ../../source/install.rst:81
 msgid "https://cgit.freebsd.org/ports/log/www/onionshare"
-msgstr ""
+msgstr "https://cgit.freebsd.org/ports/log/www/onionshare"
 
 #: ../../source/install.rst:82
 msgid "https://www.freshports.org/www/onionshare"
-msgstr ""
+msgstr "https://www.freshports.org/www/onionshare"
 
 #: ../../source/install.rst:85
 msgid "Manual pkg Installation"
-msgstr ""
+msgstr "Рачна инсталација со pkg"
 
 #: ../../source/install.rst:87
 msgid ""
@@ -243,6 +305,10 @@ msgid ""
 "``pyXY`` specifying the version of Python the package was built for. So, in "
 "order to install OnionShare for Python 3.9, use::"
 msgstr ""
+"За да го инсталирате изградениот пакет, користете ``pkg install pyXY-"
+"onionshare``, каде што ``pyXY`` ја означува верзијата на Python за која е "
+"изграден пакетот. Значи, за да го инсталирате OnionShare за Python 3.9, "
+"користете::"
 
 #: ../../source/install.rst:91
 msgid ""
@@ -250,6 +316,9 @@ msgid ""
 "built package. Replace ``py39-onionshare`` by ``py39-onionshare-cli`` if you "
 "want to install that version."
 msgstr ""
+"Има и верзија на OnionShare **само за командна линија**, достапна како "
+"претходно изграден пакет. Заменете го ``py39-onionshare`` со ``py39-"
+"onionshare-cli`` ако сакате да ја инсталирате таа верзија."
 
 #: ../../source/install.rst:93
 msgid ""
@@ -257,10 +326,13 @@ msgid ""
 "please refer to its `official Handbook section about pkg <https://"
 "docs.freebsd.org/en/books/handbook/ports/#pkgng-intro>`_."
 msgstr ""
+"За дополнителни информации и детали за претходно изградените пакети за "
+"FreeBSD, погледнете го `официјалниот дел за pkg во прирачникот <https://"
+"docs.freebsd.org/en/books/handbook/ports/#pkgng-intro>`_."
 
 #: ../../source/install.rst:96
 msgid "Manual port Installation"
-msgstr ""
+msgstr "Рачна инсталација од портови"
 
 #: ../../source/install.rst:98
 msgid ""
@@ -268,6 +340,9 @@ msgid ""
 "<https://freebsd.org/ports/>`_ you must have checked out before and run the "
 "following::"
 msgstr ""
+"За да го инсталирате портот за FreeBSD, преминете во папката на `колекцијата "
+"портови <https://freebsd.org/ports/>`_ што мора претходно да сте ја презеле "
+"и стартувајте го следново::"
 
 #: ../../source/install.rst:102
 msgid ""
@@ -275,6 +350,9 @@ msgid ""
 "only** version of OnionShare. Replace ``www/onionshare`` by ``www/onionshare-"
 "cli`` if you want to install that version."
 msgstr ""
+"Колекцијата портови нуди и посебен порт за верзијата на OnionShare **само за "
+"командна линија**. Заменете го ``www/onionshare`` со ``www/onionshare-cli`` "
+"ако сакате да ја инсталирате таа верзија."
 
 #: ../../source/install.rst:104
 msgid ""
@@ -282,10 +360,13 @@ msgid ""
 "please refer to its `official Handbook section about ports <https://"
 "docs.freebsd.org/en/books/handbook/ports/#ports-using>`_."
 msgstr ""
+"За дополнителни информации и детали за колекцијата портови на FreeBSD, "
+"погледнете го `официјалниот дел за портови во прирачникот <https://"
+"docs.freebsd.org/en/books/handbook/ports/#ports-using>`_."
 
 #: ../../source/install.rst:109
 msgid "Verifying PGP signatures"
-msgstr ""
+msgstr "Проверка на PGP-потписите"
 
 #: ../../source/install.rst:111
 msgid ""
@@ -295,10 +376,15 @@ msgid ""
 "include operating system-specific signatures, and you can just rely on those "
 "alone if you'd like."
 msgstr ""
+"Можете да проверите дали пакетот што го преземате е легитимен и дали некој "
+"не го менувал со проверка на неговиот PGP-потпис. За Windows и macOS овој "
+"чекор не е задолжителен и дава дополнителен слој заштита: извршните датотеки "
+"на OnionShare вклучуваат потписи специфични за оперативниот систем и, ако "
+"сакате, можете да се потпрете само на нив."
 
 #: ../../source/install.rst:115
 msgid "Signing key"
-msgstr ""
+msgstr "Клуч за потпишување"
 
 #: ../../source/install.rst:117
 msgid ""
@@ -306,15 +392,19 @@ msgid ""
 "particular release. Here is the GPG key information for each of the core "
 "developers of OnionShare:"
 msgstr ""
+"Пакетите ги потпишува главниот развивач што е одговорен за соодветното "
+"издание. Еве ги информациите за GPG-клучевите на секој од главните развивачи "
+"на OnionShare:"
 
 #: ../../source/install.rst:120
 msgid "Micah Lee:"
-msgstr ""
+msgstr "Micah Lee:"
 
 #: ../../source/install.rst:121
 msgid ""
 "PGP public key fingerprint ``927F419D7EC82C2F149C1BD1403C2657CD994F73``."
 msgstr ""
+"Отпечаток на јавниот PGP-клуч ``927F419D7EC82C2F149C1BD1403C2657CD994F73``."
 
 #: ../../source/install.rst:122
 msgid ""
@@ -322,15 +412,19 @@ msgid ""
 "keys.openpgp.org/vks/v1/by-fingerprint/"
 "927F419D7EC82C2F149C1BD1403C2657CD994F73>`_."
 msgstr ""
+"Клучот на Micah можете да го преземете `од серверот за клучеви "
+"keys.openpgp.org <https://keys.openpgp.org/vks/v1/by-fingerprint/"
+"927F419D7EC82C2F149C1BD1403C2657CD994F73>`_."
 
 #: ../../source/install.rst:124
 msgid "Saptak Sengupta:"
-msgstr ""
+msgstr "Saptak Sengupta:"
 
 #: ../../source/install.rst:125
 msgid ""
 "PGP public key fingerprint ``2AE3D40A6905C8E4E8ED95ECE46A2B977C14666B``."
 msgstr ""
+"Отпечаток на јавниот PGP-клуч ``2AE3D40A6905C8E4E8ED95ECE46A2B977C14666B``."
 
 #: ../../source/install.rst:126
 msgid ""
@@ -338,15 +432,19 @@ msgid ""
 "keys.openpgp.org/vks/v1/by-fingerprint/"
 "2AE3D40A6905C8E4E8ED95ECE46A2B977C14666B>`_."
 msgstr ""
+"Клучот на Saptak можете да го преземете `од серверот за клучеви "
+"keys.openpgp.org <https://keys.openpgp.org/vks/v1/by-fingerprint/"
+"2AE3D40A6905C8E4E8ED95ECE46A2B977C14666B>`_."
 
 #: ../../source/install.rst:128
 msgid "Miguel Jacq:"
-msgstr ""
+msgstr "Miguel Jacq:"
 
 #: ../../source/install.rst:129
 msgid ""
 "PGP public key fingerprint ``54A91143AE0AB4F7743B01FE888ED1B423A3BC99``."
 msgstr ""
+"Отпечаток на јавниот PGP-клуч ``54A91143AE0AB4F7743B01FE888ED1B423A3BC99``."
 
 #: ../../source/install.rst:130
 msgid ""
@@ -354,6 +452,9 @@ msgid ""
 "keys.openpgp.org/vks/v1/by-fingerprint/"
 "54A91143AE0AB4F7743B01FE888ED1B423A3BC99>`_."
 msgstr ""
+"Клучот на Miguel можете да го преземете `од серверот за клучеви "
+"keys.openpgp.org <https://keys.openpgp.org/vks/v1/by-fingerprint/"
+"54A91143AE0AB4F7743B01FE888ED1B423A3BC99>`_."
 
 #: ../../source/install.rst:132
 msgid ""
@@ -361,10 +462,13 @@ msgid ""
 "want `GPGTools <https://gpgtools.org/>`_, and for Windows you probably want "
 "`Gpg4win <https://www.gpg4win.org/>`_."
 msgstr ""
+"За да ги проверувате потписите, мора да имате инсталирано GnuPG. За macOS "
+"веројатно ви треба `GPGTools <https://gpgtools.org/>`_, а за Windows "
+"веројатно ви треба `Gpg4win <https://www.gpg4win.org/>`_."
 
 #: ../../source/install.rst:135
 msgid "Signatures"
-msgstr ""
+msgstr "Потписи"
 
 #: ../../source/install.rst:137
 msgid ""
@@ -373,10 +477,15 @@ msgid ""
 "folders named for each version of OnionShare. You can also find them on the "
 "`GitHub Releases page <https://github.com/onionshare/onionshare/releases>`_."
 msgstr ""
+"Потписите (како датотеки ``.asc``), како и пакетите за Windows, macOS, "
+"Flatpak, Snap и изворниот код, ќе ги најдете на https://onionshare.org/dist/ "
+"во папките именувани според секоја верзија на OnionShare. Можете да ги "
+"најдете и на `страницата GitHub Releases <https://github.com/onionshare/"
+"onionshare/releases>`_."
 
 #: ../../source/install.rst:141
 msgid "Verifying"
-msgstr ""
+msgstr "Проверка"
 
 #: ../../source/install.rst:143
 msgid ""
@@ -384,26 +493,29 @@ msgid ""
 "keychain, downloaded the binary and ``.asc`` signature, you can verify the "
 "binary in a terminal like this:"
 msgstr ""
+"Откако ќе ги увезете јавните клучеви на главните развивачи во вашиот "
+"привезок за клучеви во GnuPG и ќе ги преземете извршната датотека и потписот "
+"``.asc``, можете да ја проверите извршната датотека во терминал вака:"
 
 #: ../../source/install.rst:145
 msgid "For Windows::"
-msgstr ""
+msgstr "За Windows::"
 
 #: ../../source/install.rst:149
 msgid "For macOS::"
-msgstr ""
+msgstr "За macOS::"
 
 #: ../../source/install.rst:153
 msgid "For Linux::"
-msgstr ""
+msgstr "За Linux::"
 
 #: ../../source/install.rst:159
 msgid "and for the source file::"
-msgstr ""
+msgstr "и за изворната датотека::"
 
 #: ../../source/install.rst:163
 msgid "The expected output looks like this::"
-msgstr ""
+msgstr "Очекуваниот излез изгледа вака::"
 
 #: ../../source/install.rst:173
 msgid ""
@@ -411,6 +523,8 @@ msgid ""
 "integrity of the file (malicious or otherwise), and you should not install "
 "the package."
 msgstr ""
+"Ако не видите ``Good signature from``, можеби има проблем со интегритетот на "
+"датотеката (злонамерен или друг) и не треба да го инсталирате пакетот."
 
 #: ../../source/install.rst:175
 msgid ""
@@ -418,6 +532,9 @@ msgid ""
 "means you haven't defined a level of \"trust\" of Micah's (the core "
 "developer) PGP key."
 msgstr ""
+"Предупредувањето ``WARNING:`` прикажано погоре не е проблем со пакетот, туку "
+"само значи дека не сте определиле ниво на „доверба“ во PGP-клучот на Micah "
+"(главниот развивач)."
 
 #: ../../source/install.rst:177
 msgid ""
@@ -426,3 +543,7 @@ msgid ""
 "the `Tor Project <https://support.torproject.org/tbb/how-to-verify-signature/"
 ">`_ may be useful."
 msgstr ""
+"Ако сакате да дознаете повеќе за проверката на PGP-потписи, корисни може да "
+"ви бидат упатствата за `Qubes OS <https://www.qubes-os.org/security/"
+"verifying-signatures/>`_ и на `Tor Project <https://support.torproject.org/"
+"tbb/how-to-verify-signature/>`_."
