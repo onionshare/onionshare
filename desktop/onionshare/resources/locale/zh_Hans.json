@@ -307,5 +307,6 @@
     "error_download_canceled": "下载已取消。",
     "error_download_dir_permission_denied": "创建下载目录时权限被拒绝：{}",
     "error_download_dir_not_available": "查找可用的下载目录时出错。",
-    "moat_bridge_type_label": "要请求的网桥类型："
+    "moat_bridge_type_label": "要请求的网桥类型：",
+    "settings_error_bundled_tor_missing_transport": "您的网桥设置需要 {} 可插拔传输，但 OnionShare 无法找到 {}。"
 }
