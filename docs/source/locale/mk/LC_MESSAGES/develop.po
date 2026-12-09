@@ -6,23 +6,25 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: OnionShare 2.5\n"
-"Report-Msgid-Bugs-To: \n"
+"Report-Msgid-Bugs-To: onionshare-dev@lists.riseup.net\n"
 "POT-Creation-Date: 2026-11-07 11:53+1100\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
+"PO-Revision-Date: 2026-11-30 00:51+0000\n"
+"Last-Translator: stojkovskistefan <stefanstojkovski@gmail.com>\n"
 "Language-Team: none\n"
 "Language: mk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n==1 || n%10==1 ? 0 : 1;\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #: ../../source/develop.rst:2
 msgid "Developing OnionShare"
-msgstr ""
+msgstr "Развој на OnionShare"
 
 #: ../../source/develop.rst:7
 msgid "Collaborating"
-msgstr ""
+msgstr "Соработка"
 
 #: ../../source/develop.rst:9
 msgid ""
@@ -34,22 +36,35 @@ msgid ""
 "this team <https://keybase.io/team/onionshare>`_. Within the app, go to "
 "\"Teams\", click \"Join a Team\", and type \"onionshare\"."
 msgstr ""
+"OnionShare има отворен тим на Keybase каде што се дискутира за проектот, се "
+"поставуваат прашања, се споделуваат идеи и дизајни и се прават планови за "
+"понатамошниот развој. (Тоа е и лесен начин да им испраќате директни пораки "
+"шифрирани од крај до крај на другите во заедницата на OnionShare, на пример "
+"адреси на OnionShare.) За да го користите Keybase, преземете ја "
+"`апликацијата Keybase <https://keybase.io/download>`_, направете сметка и "
+"`зачленете се во овој тим <https://keybase.io/team/onionshare>`_. Во "
+"апликацијата, одете во „Teams“, кликнете „Join a Team“ и напишете „onionshare"
+"“."
 
 #: ../../source/develop.rst:12
 msgid ""
 "OnionShare also has a `mailing list <https://lists.riseup.net/www/subscribe/"
 "onionshare-dev>`_ for developers and and designers to discuss the project."
 msgstr ""
+"OnionShare има и `мејлинг-листа <https://lists.riseup.net/www/subscribe/"
+"onionshare-dev>`_ каде што развивачите и дизајнерите дискутираат за проектот."
 
 #: ../../source/develop.rst:15
 msgid "Contributing Code"
-msgstr ""
+msgstr "Придонес со код"
 
 #: ../../source/develop.rst:17
 msgid ""
 "OnionShare source code is to be found in this Git repository: https://"
 "github.com/onionshare/onionshare"
 msgstr ""
+"Изворниот код на OnionShare се наоѓа во ова Git-репозиториум: https://"
+"github.com/onionshare/onionshare"
 
 #: ../../source/develop.rst:19
 msgid ""
@@ -58,6 +73,11 @@ msgid ""
 "also review all of the `open issues <https://github.com/onionshare/"
 "onionshare/issues>`_ on GitHub to see if there are any you'd like to tackle."
 msgstr ""
+"Ако сакате да придонесете со код за OnionShare, добро е да се зачлените во "
+"тимот на Keybase и да поставите прашања за она на што мислите да работите. "
+"Прегледајте ги и сите `отворени проблеми <https://github.com/onionshare/"
+"onionshare/issues>`_ на GitHub за да видите дали има некој што би сакале да "
+"го решите."
 
 #: ../../source/develop.rst:22
 msgid ""
@@ -65,10 +85,14 @@ msgid ""
 "repository and one of the project maintainers will review it and possibly "
 "ask questions, request changes, reject it, or merge it into the project."
 msgstr ""
+"Кога ќе бидете подготвени да придонесете со код, отворете барање за "
+"спојување (pull request) во репозиториумот на GitHub и еден од одржувачите "
+"на проектот ќе го прегледа и можеби ќе постави прашања, ќе побара измени, ќе "
+"го одбие или ќе го спои во проектот."
 
 #: ../../source/develop.rst:27
 msgid "Starting Development"
-msgstr ""
+msgstr "Почеток на развојот"
 
 #: ../../source/develop.rst:29
 msgid ""
@@ -78,6 +102,12 @@ msgid ""
 "command-line version, and the ``desktop/README.md`` file to learn how to set "
 "up your development environment for the graphical version."
 msgstr ""
+"OnionShare е развиен во Python. За да започнете, клонирајте го Git-"
+"репозиториумот на https://github.com/onionshare/onionshare/, па прочитајте "
+"ја датотеката ``cli/README.md`` за да научите како да ја поставите "
+"развојната околина за верзијата за командна линија и датотеката ``desktop/"
+"README.md`` за да научите како да ја поставите развојната околина за "
+"графичката верзија."
 
 #: ../../source/develop.rst:32
 msgid ""
@@ -85,14 +115,17 @@ msgid ""
 "install dependencies for your platform, and to run OnionShare from the "
 "source tree."
 msgstr ""
+"Тие датотеки ги содржат потребните технички упатства и команди за "
+"инсталирање на зависностите за вашата платформа и за стартување на "
+"OnionShare од изворното дрво."
 
 #: ../../source/develop.rst:35
 msgid "Debugging tips"
-msgstr ""
+msgstr "Совети за дебагирање"
 
 #: ../../source/develop.rst:38
 msgid "Verbose mode"
-msgstr ""
+msgstr "Детален режим"
 
 #: ../../source/develop.rst:40
 msgid ""
@@ -102,12 +135,19 @@ msgid ""
 "initialized, when events occur (like buttons clicked, settings saved or "
 "reloaded), and other debug info. For example::"
 msgstr ""
+"При развојот е практично OnionShare да се стартува од терминал и на "
+"командата да се додаде знаменцето ``--verbose`` (или ``-v``). Тоа печати "
+"многу корисни пораки во терминалот, на пример кога се иницијализираат "
+"одредени објекти, кога се случуваат настани (како кликнати копчиња, зачувани "
+"или повторно вчитани поставки) и други информации за дебагирање. На пример::"
 
 #: ../../source/develop.rst:117
 msgid ""
 "You can add your own debug messages by running the ``Common.log`` method "
 "from ``onionshare/common.py``. For example::"
 msgstr ""
+"Можете да додадете свои пораки за дебагирање со методот ``Common.log`` од "
+"``onionshare/common.py``. На пример::"
 
 #: ../../source/develop.rst:121
 msgid ""
@@ -115,10 +155,13 @@ msgid ""
 "OnionShare, or the value of certain variables before and after they are "
 "manipulated."
 msgstr ""
+"Ова може да биде корисно кога ја проучувате низата настани што се случуваат "
+"при користењето на OnionShare или вредноста на одредени променливи пред и "
+"откако ќе се променат."
 
 #: ../../source/develop.rst:124
 msgid "Local Only"
-msgstr ""
+msgstr "Само локално"
 
 #: ../../source/develop.rst:126
 msgid ""
@@ -126,6 +169,9 @@ msgid ""
 "altogether during development. You can do this with the ``--local-only`` "
 "flag. For example::"
 msgstr ""
+"Tor е бавен и при развојот често е практично стартувањето onion услуги "
+"целосно да се прескокне. Тоа можете да го направите со знаменцето ``--local-"
+"only``. На пример::"
 
 #: ../../source/develop.rst:165
 msgid ""
@@ -133,10 +179,13 @@ msgid ""
 "browser like Firefox, instead of using the Tor Browser. The private key is "
 "not actually needed in local-only mode, so you can ignore it."
 msgstr ""
+"Во овој случај, URL-адресата ``http://127.0.0.1:17641`` ја вчитувате во "
+"обичен веб-прелистувач како Firefox, наместо во Tor Browser. Во режимот само "
+"локално приватниот клуч всушност не е потребен, па можете да го занемарите."
 
 #: ../../source/develop.rst:168
 msgid "Contributing Translations"
-msgstr ""
+msgstr "Придонес со преводи"
 
 #: ../../source/develop.rst:170
 msgid ""
@@ -145,21 +194,30 @@ msgid ""
 "projects/onionshare/>`_. Always keep the \"OnionShare\" in latin letters, "
 "and use \"OnionShare (localname)\" if needed."
 msgstr ""
+"Помогнете OnionShare да биде полесен за користење и попознат и попривлечен "
+"за луѓето со тоа што ќе го преведувате на `Hosted Weblate <https://"
+"hosted.weblate.org/projects/onionshare/>`_. „OnionShare“ секогаш оставајте "
+"го со латинични букви и, ако е потребно, користете „OnionShare (локално име)"
+"“."
 
 #: ../../source/develop.rst:172
 msgid ""
 "To help translate, make a Hosted Weblate account and start contributing."
 msgstr ""
+"За да помогнете со преводот, направете сметка на Hosted Weblate и почнете да "
+"придонесувате."
 
 #: ../../source/develop.rst:175
 msgid "Suggestions for Original English Strings"
-msgstr ""
+msgstr "Предлози за оригиналните англиски низи"
 
 #: ../../source/develop.rst:177
 msgid ""
 "Sometimes the original English strings are wrong, or don't match between the "
 "application and the documentation."
 msgstr ""
+"Понекогаш оригиналните англиски низи се погрешни или не се совпаѓаат меѓу "
+"апликацијата и документацијата."
 
 #: ../../source/develop.rst:179
 msgid ""
@@ -168,10 +226,15 @@ msgid ""
 "developers see the suggestion, and can potentially modify the string via the "
 "usual code review processes."
 msgstr ""
+"Предлагајте подобрувања на изворните низи така што ќе го додадете @kingu во "
+"вашиот коментар на Weblate или ќе отворите проблем (issue) или барање за "
+"спојување (pull request) на GitHub. Второто осигурува дека сите развивачи го "
+"гледаат предлогот и можат да ја изменат низата преку вообичаениот процес на "
+"преглед на код."
 
 #: ../../source/develop.rst:183
 msgid "Status of Translations"
-msgstr ""
+msgstr "Состојба на преводите"
 
 #: ../../source/develop.rst:184
 msgid ""
@@ -179,3 +242,6 @@ msgid ""
 "language not yet started, please write to the mailing list: onionshare-"
 "dev@lists.riseup.net"
 msgstr ""
+"Ова е тековната состојба на преводите. Ако сакате да започнете превод на "
+"јазик што сè уште не е започнат, пишете на мејлинг-листата: onionshare-"
+"dev@lists.riseup.net"

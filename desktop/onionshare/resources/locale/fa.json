@@ -291,5 +291,11 @@
     "gui_download_mode_no_files": "هنوز هیچ فایلی دانلود نشده است",
     "gui_new_tab_download_button": "دانلود یک سهم",
     "gui_main_page_download_button": "شروع دانلود",
-    "gui_close_tab_warning_download_description": "بستن تبی که در حال دانلود یک فایل اشتراک‌گذاری‌شده است؟"
+    "gui_close_tab_warning_download_description": "بستن تبی که در حال دانلود یک فایل اشتراک‌گذاری‌شده است؟",
+    "mode_settings_receive_max_upload_size_checkbox": "حداکثر اندازه آپلود را محدود کنید",
+    "settings_error_bundled_tor_missing_transport": "تنظیمات پل شما به {} حمل و نقل قابل اتصال نیاز دارد، اما OnionShare نتوانست {} را پیدا کند.",
+    "history_downloads_error": "هنگام بارگیری خطایی روی داد: {}",
+    "error_download_invalid_onion_url": "لطفاً یک URL .onion معتبر وارد کنید.",
+    "error_download_http_status": "اشتراک‌گذاری دانلود نشد. سرور کد وضعیت HTTP {} را برگرداند.",
+    "moat_bridge_type_label": "نوع پل مورد درخواست:"
 }

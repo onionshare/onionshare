@@ -307,5 +307,6 @@
     "error_download_timeout": "ダウンロードがタイムアウトしました。",
     "error_download_canceled": "ダウンロードがキャンセルされました。",
     "error_download_dir_permission_denied": "ダウンロードディレクトリーの作成が拒否されました: {}",
-    "error_download_dir_not_available": "利用可能なダウンロードディレクトリーが見つかりませんでした。"
+    "error_download_dir_not_available": "利用可能なダウンロードディレクトリーが見つかりませんでした。",
+    "settings_error_bundled_tor_missing_transport": "ブリッジの設定には {} Pluggable Transport が必要ですが、OnionShare は {} を見つけられませんでした。"
 }
