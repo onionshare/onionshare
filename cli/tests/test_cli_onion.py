@@ -1,4 +1,5 @@
 import os
+import shutil
 import sys
 from unittest.mock import Mock, call
 
@@ -10,6 +11,7 @@ from onionshare_cli.censorship import CensorshipCircumventionError
 from onionshare_cli.common import CannotFindTor, Common
 from onionshare_cli.meek import MeekNotFound, MeekNotRunning
 from onionshare_cli.onion import BundledTorMissingTransport, Onion
+from onionshare_cli.settings import Settings
 
 
 class FakeSettings:
@@ -438,3 +440,25 @@ class TestAutomaticConnection:
         from_port.assert_called_once_with(port=19051)
         controller.authenticate.assert_called_once_with()
         from_socket.assert_not_called()
+
+
+@pytest.mark.tor
+@pytest.mark.skipif(
+    sys.platform != "linux" or shutil.which("tor") is None,
+    reason="requires Linux with tor installed",
+)
+class TestBundledTor:
+    def test_tor_exits_when_onionshare_disconnects(self, common_obj):
+        onion = Onion(common_obj, use_tmp_dir=True)
+        try:
+            # Stop connecting at the first status update, leaving tor running
+            onion.connect(
+                custom_settings=Settings(common_obj),
+                tor_status_update_func=lambda progress, summary: False,
+            )
+            # The control connection closes like this when OnionShare is
+            # killed, or when the terminal it runs in is closed
+            onion.c.close()
+            onion.tor_proc.wait(timeout=10)
+        finally:
+            onion.cleanup()
