@@ -351,6 +351,12 @@ class Onion(object):
             torrc_template = torrc_template.replace(
                 "{{webtunnel_path}}", str(self.webtunnel_file_path)
             )
+            # Have tor exit with OnionShare, even if OnionShare is killed or
+            # its terminal is closed. stem takes ownership of tor when it
+            # authenticates, so tor exits as soon as the controller goes away.
+            torrc_template = torrc_template.replace(
+                "{{owning_controller_process}}", str(os.getpid())
+            )
 
             with open(self.tor_torrc, "w") as f:
                 self.common.log("Onion", "connect", "Writing torrc template file")
